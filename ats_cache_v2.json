@@ -158,7 +158,8 @@
   "guessed": true
  },
  "Auth0": {
-  "ats": null
+  "ats": "greenhouse",
+  "slug": "okta"
  },
  "Aujas": {
   "ats": null
