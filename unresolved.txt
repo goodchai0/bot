@@ -24,7 +24,6 @@ AppInventiv	https://appinventiv.com/careers
 Aptiv	https://www.aptiv.com/careers
 Alphabet Inc	https://careers.google.com/
 Arista Networks	https://www.arista.com/en/careers
-Auth0	https://auth0.com/careers
 Aujas	https://www.aujas.com/aujas-careers
 App Dynamics	https://www.appdynamics.com/company/careers/
 Atos	https://atos.net/en/careers
