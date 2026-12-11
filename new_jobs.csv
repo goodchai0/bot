@@ -1,404 +1,171 @@
 company,title,location,posted,source,url
-Expedia,Software Development Engineer II - (Backend),India - Gurgaon,2026-12-10,workday,https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Software-Development-Engineer-II----Backend-_R-111652
-Expedia,Software Development Engineer II,India - Gurgaon,2026-12-10,workday,https://expedia.wd108.myworkdayjobs.com/search/job/India---Gurgaon/Software-Development-Engineer-II_R-111497
-Twilio,"Software Engineer (L2), Applied Search",Remote - India,2026-12-10,greenhouse,https://job-boards.greenhouse.io/twilio/jobs/8003041
-Amazon,"Software Engineer, DynamoDB Performance",,,crawler,https://atoz.amazon/en-us/jobs/job/10625030
-Aptiv,Software,,,crawler,https://www.aptiv.com/en/jobs/key-hiring-areas/software
-AppInventiv,How to Lower the Mobile App Frontend Maintenance Cost,,,crawler,https://appinventiv.com/blog/reduce-app-frontend-maintenance-cost/
-Cognizant,Gen AI Engineer,,,crawler,https://careers.cognizant.com/global-en/jobs/20000322317/gen-ai-engineer/
-Cognizant,Software Engineer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071605871/software-engineer/
-Cognizant,Java Developer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071007852/java-developer/
-Cognizant,Java Developer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071007851/java-developer/
-Cognizant,Full Stack Developer (Angular & Java),,,crawler,https://careers.cognizant.com/global-en/jobs/00071350621/full-stack-developer-angular-java/
-Cognizant,DataStage Developer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071454511/datastage-developer/
-Cognizant,Java Developer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071007853/java-developer/
-Cognizant,Camunda BPM Developer - 71073071,,,crawler,https://careers.cognizant.com/global-en/jobs/00071073071/camunda-bpm-developer-71073071/
-Cognizant,DeltaV Engineer,,,crawler,https://careers.cognizant.com/global-en/jobs/00066487403/deltav-engineer/
-Cvent,"Snowflake Developer, Data Warehousing",,,crawler,https://careers.cvent.com/jobs/13350?lang=en-us
-Ericsson,Software Engineer,"Chennai,Tamil Nadu,India Product Development",,crawler,https://jobs.ericsson.com/careers/job/563121777768253
-Hewlett-Packard,Machine Learning Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898110
-Hewlett-Packard,AI and Ml Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898111
-Hewlett-Packard,Machine Learning Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898112
-Hewlett-Packard,Machine Learning Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898113
-Hewlett-Packard,Machine Learning Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898117
-Hewlett-Packard,Machine Learning Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898119
-Hewlett-Packard,AI & Ml Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898120
-Hewlett-Packard,AI & Ml Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898121
-Hewlett-Packard,Machine Learning Engineer,"Bengaluru, Karnataka, India Software",,crawler,https://apply.hp.com/careers/job/45898122
-Hewlett-Packard,Machine Learning Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,AI and Ml Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,Machine Learning Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,Machine Learning Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,Machine Learning Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,Machine Learning Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,AI & Ml Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,AI & Ml Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Hewlett-Packard,Machine Learning Engineer,"[""Bengaluru, Karnataka, India""]",,crawler-json,https://apply.hp.com/careers?query=software+engineer&start=0&pid=45313719&sort_by=relevance
-Grab,"Software Engineer, iOS",,,crawler,https://www.grab.careers/en/jobs/744000166374865/software-engineer-ios/
-Grab,"Software Engineer, Backend",,,crawler,https://www.grab.careers/en/jobs/744000166368459/software-engineer-backend/
-Intuitive,Simulated Use Test Engineer 2,,,crawler,https://careers.intuitive.com/en/jobs/744000166266102/JOB222338/simulated-use-test-engineer-2/
-NASA,"Chief Engineer, Glenn Research Center",,,crawler,https://nasa.usajobs.gov/job/895996900
-Optum,"AI/ML Engineer, Cloud Experience - Multiple Locations","2393524 | Chennai, Tamil Nadu",,crawler,https://careers.unitedhealthgroup.com/job/chennai/ai-ml-engineer-cloud-experience-multiple-locations/34088/104419517024
-Qualcomm,Wireless Systems Test Engineer (WLAN & Edge AI),"Chennai, Tamil Nādu, India Systems Test Engineering",,crawler,https://careers.qualcomm.com/careers/job/446719935827
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Common Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Restricted Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,software-code,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,software tools,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Network,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software Providers,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Consumer Software Solutions,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Qualcomm Software Center,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Windows on Snapdragon | PC Developer Ecosystem | Qualcomm,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Events,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Edge AI Developer Hackathon,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Events Archive ,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Snapdragon Game Studios Developer Forum,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,RF Front-End,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Tools,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Innominds Software iDhi - Edge AI Platform,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Innominds Software iDhi - Sensor Gateway,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Innominds Software iDHI - Telematics Control Unit,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Blog,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Blog,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Common Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Restricted Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,software-code,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,software tools,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Network,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software Providers,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Consumer Software Solutions,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Qualcomm Software Center,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Windows on Snapdragon | PC Developer Ecosystem | Qualcomm,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Events,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Edge AI Developer Hackathon,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Events Archive ,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Snapdragon Game Studios Developer Forum,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,RF Front-End,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Developer Tools,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Innominds Software iDhi - Edge AI Platform,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Innominds Software iDhi - Sensor Gateway,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Innominds Software iDHI - Telematics Control Unit,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Software,,,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-Qualcomm,Wireless Systems Test Engineer (WLAN & Edge AI),"[""Chennai, Tamil N\u0101du, India""]",,crawler-json,https://careers.qualcomm.com/careers?query=software+engineer&start=0&pid=446721161405&sort_by=relevance
-QuEST Global,Integrity Engineer,,,crawler,https://careers.quest-global.com/global/en/job/P-125328/Integrity-Engineer
-QuEST Global,Electronics Design Engineer,,,crawler,https://careers.quest-global.com/global/en/job/P-125321/Electronics-Design-Engineer
-Segment,"Software Engineer (L2), Applied Search",Engineering Remote - India,,crawler,https://jobs.twilio.com/careers/job/1099554030043
-Segment,Software Development Engineer (L3),"[""Remote - Colombia""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,"Software Engineer (L2), Applied Search","[""Remote - India""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (DevOps Observability),"[""Remote - Ireland""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,"Software Engineer, (P2)","[""Remote - US""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (L2) Messaging Channels Team ,"[""Remote - US""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (L2) SuperNetwork,"[""Remote - Estonia""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (L2) Supernetwork,"[""Remote - Ireland""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (L2) ,"[""Remote - US""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (L2) Messaging Channels Team ,"[""Remote - US""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (L2) SuperNetwork,"[""Remote - Estonia""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Engineer (L2) Supernetwork,"[""Remote - Ireland""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,Software Development Engineer (L2),"[""Remote - Colombia""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Segment,"Software Engineer, (P2)","[""Remote - US""]",,crawler-json,https://jobs.twilio.com/careers?query=software+engineer&start=0&pid=1099554030043&sort_by=relevance
-Snap,"Software Engineer, Specs",,,crawler,https://careers.snap.com/job?id=R0047732&lang=en-US
-Swiss Re,"Kubernetes Platform Engineer, Bratislava (SK)",,,crawler,https://www.swissre.com/careers/job/Kubernetes-Platform-Engineer/1465134033
-United Health Group,"AI/ML Engineer, Cloud Experience - Multiple Locations","2393524 | Chennai, Tamil Nadu",,crawler,https://careers.unitedhealthgroup.com/job/chennai/ai-ml-engineer-cloud-experience-multiple-locations/34088/104419517024
-Trello,Full Stack Software Engineer (Multiple Positions),,,crawler,https://www.atlassian.com/company/careers/details/31101
-Verizon,DNS-GSLB Security Engineer,,,crawler,https://mycareer.verizon.com/jobs/r-1097661/dns-gslb-security-engineer/
-Wipro,Software Engineer,,,crawler,https://careers.wipro.com/job/Software-Engineer/223947-en_US
-Wipro,SOFTWARE ENGINEER L3(CONTRACT),,,crawler,https://careers.wipro.com/job/SOFTWARE-ENGINEER-L3%28CONTRACT%29/133993-en_US
-Zenq,Monitoring Engineer,,,crawler,https://careers.quality-ai.com/job/Bangalore-Monitoring-Engineer-560045/62250344/
-Digitrix Software LLP,Java Backend Developer,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4499338989
-ACL Digital,Java Backend Developer,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4498379316
-Real Jobs Consulting Services,Java Developer (Fintech),Greater Bengaluru Area,2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500686424
-Infosys,Java SpringBoot AWS Developer,"Bengaluru East, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4499608928
-DexCare,Frontend Engineer - II,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4498387474
-Ivanti,Software Engineer - Frontend,"Bengaluru, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4498324034
-Viraaj HR Solutions Private Limited,Python Developer,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4499687820
-Bright Money,SDE II,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500676352
-Paribus AI,Python Backend Engineer,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500658881
-Recrew AI,Software Engineer,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500699314
-LinkedIn,Software Engineer- Integration Engineer,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500834131
-iVoyant,AI Software Engineer,"Bengaluru, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4499319098
-PayPal,"Software Engineer, Android","Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4500801410
-Oracle,Software Developer Engineer,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4498336315
-Primetrace,Android - SDE 1,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4498713295
-Meraki Labs,Software Engineer,"Bengaluru, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4500400337
-Oracle,Platform Software Engineer 2,"Bengaluru, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4481888182
-Uplers,Backend Engineer,"Bengaluru, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4500445820
-Siemens,Software Developer - C++,"Bangalore Rural, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4497944668
-Relevance Lab,Full Stack Engineer,"Bengaluru, Karnataka, India",2026-12-09,linkedin,https://www.linkedin.com/jobs/view/4500284758
-Quest Global,"C, C++, and Java Developer","KA, India",2026-12-10,indeed-direct,https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125386EXTERNALENGLOBAL/C-C-and-Java-Developer?utm_source=indeed&utm_medium=phenom-feeds
-NIKE,"Software Engineer II, ITC","KA, India",2026-12-10,indeed-direct,https://careers.nike.com/software-engineer-ii-itc/job/R-89917
-BTPL,Java Developer-Telecom,"KA, India",2026-12-10,indeed-direct,https://benison.keka.com/careers/jobdetails/100041?source=indeed%20job%20posts
-Millennium Management,"Software Engineer, Post-Trade Platform (Java/Angular)","KA, India",2026-12-10,indeed-direct,https://mlp.eightfold.ai/careers/job/755959686265?domain=mlp.com
-Smartsheet,Software Engineer - Full Stack,"KA, India",2026-12-09,indeed-direct,https://grnh.se/n0pyf41c1us
-Britive,Software Engineer (Cloud),"KA, India",2026-12-09,indeed-direct,https://grnh.se/d78932244us
-Google,"Software Engineer, ML Infrastructure, PhD, Early Career, 2027","KA, India",2026-12-09,indeed-direct,https://careers.google.com/jobs/results/139786798740972230-software-engineer/
-Britive,Software Engineer (Cloud),"KA, India",2026-12-09,indeed-direct,https://grnh.se/d5f783794us
-Sirius Embedded Software (Excelfore ),Java Developer,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-sirius-embedded-software-excelfore-bengaluru-3-to-6-years-101226024412
-Coforge,Java Developer,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-coforge-bengaluru-4-to-8-years-101226023683
-Infosys,Java Developer,"Bengaluru, Hyderabad, Delhi / NCR, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-infosys-hyderabad-bengaluru-delhi-ncr-8-to-13-years-300826005147
-Infosys,Java Developer,"Bengaluru, Hyderabad, Delhi / NCR, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-infosys-hyderabad-bengaluru-delhi-ncr-2-to-7-years-300826005143
-Novotree Minds Consulting,Java Developer,"Bengaluru(Sarjapur), India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-novotree-minds-consulting-bengaluru-6-to-8-years-101226013207
-Virtusa,Java developer with Lang graph,"Bengaluru, Hyderabad, Chennai, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-developer-with-lang-graph-virtusa-hyderabad-chennai-bengaluru-6-to-10-years-091226056890
-Matrix Hr Technologies,Java Developer,"Bengaluru, Hyderabad, Chennai, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-developer-matrix-hr-technologies-hyderabad-chennai-bengaluru-7-to-10-years-091226050286
-NIKE,"Software Engineer II, ITC","KA, India",2026-12-10,indeed-direct,https://careers.nike.com/software-engineer-ii-itc/job/R-87976
-Genpact,Full stack Engineer 4A,"KA, India",2026-12-10,indeed-direct,https://genpact.wd108.myworkdayjobs.com/campussite/job/1401-G-India-1-6-FL-Surya-Park-STPI-Bangalore/Full-stack-Engineer-4A_JR10037993
-Info Edge India Ltd,Software Engineer - Frontend Developer || Bangalore/Bengaluru,"KA, India",2026-12-09,indeed-direct,https://careers.infoedge.com/infoedge/jobview/software-engineer-bangalore-2025103014002823
-Ivanti,Software Engineer - Frontend,"KA, India",2026-12-09,indeed-direct,https://grnh.se/8dbe0jie3us
-Avature,"Full Stack Modernization Engineer (.NET, React & Cloud)","KA, India",2026-12-09,indeed-direct,https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=13305&source=Indeed
-Clear Cover Insurance,Full Stack Developer,"KA, India",2026-12-09,indeed,https://in.indeed.com/viewjob?jk=add049257a3bca1a
-SuperApp,"Software Engineer, Full-Stack (Early Careers)","KA, India",2026-12-09,indeed-direct,https://grnh.se/wghazp9j2us
-GoGuardian,Software Engineer II,"KA, India",2026-12-09,indeed-direct,https://grnh.se/tuj8b5yj6us
-JFrog,Full Stack Engineer,"KA, India",2026-12-09,indeed-direct,https://grnh.se/1sbgp4g71us
-Net Connect,Front-End Application Developer,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-application-developer-net-connect-bengaluru-3-to-5-years-101226038823
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5395759-S1965560_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5468566-S1995001_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5729907-S2065317_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396784-S1961582_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396727-S1961611_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396786-S1961585_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5201658-S1908475_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693179-S2059998_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693104-S2060016_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5235961-S1918725_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439551-S1980217_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-4984726-S1860322_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5375322-S1960869_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396778-S1961592_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5383579-S1962513_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5194996-S1908074_en&title=Custom+Software+Engineer&SRC=RECNau
-Meraki Labs,"Software Engineer (Hiring Drive, 19th December) - NuPlay (Nurix AI)","KA, India",2026-12-10,indeed-direct,https://jobs.ashbyhq.com/Meraki-Labs/9f6337f5-add6-46a9-9709-0cd92445c354?utm_source=qxryKz1V4B
-Ivanti,"Software Engineer - C++, Linux, Python, Network Security","KA, India",2026-12-09,indeed-direct,https://grnh.se/72p5joog3us
-Cisco,Junior Software Engineer â€“ System QA,"KA, India",2026-12-09,indeed-direct,https://careers.cisco.com/global/en/job/2032542
-Cisco,Software Engineer,"KA, India",2026-12-09,indeed-direct,https://careers.cisco.com/global/en/job/2033370
-Ivanti,Software Engineer,"KA, India",2026-12-09,indeed-direct,https://grnh.se/f4yqied73us
-SuperApp,"Software Engineer, Backend (Early Careers)","KA, India",2026-12-09,indeed-direct,https://grnh.se/qlf7gxbv2us
-NetApp,Software Engineer,"KA, India",2026-12-08,indeed-direct,https://careers.netapp.com/job/bengaluru/software-engineer/27600/104336940912
-Harman International,Software Engineer - Python Developer,"Bengaluru, India",2026-12-10,naukri-direct,https://jobsearch.harman.com/en_US/careers/JobDetail/Software-Engineer-Python-Developer/33494
-Customertimes,JR-235713 Node.js Developer Middle,"KA, India",2026-12-09,indeed-direct,https://customertimes.careers-page.com/jobs/d54dbcac-ec23-4f2e-9974-d71a82bcd3dc?utm_medium=free_job_board&utm_source=indeed
-MiQ Digital,Software Engineer II,"KA, India",2026-12-09,indeed-direct,https://grnh.se/5w0ho0eh2us
-Palo Alto Networks,IT Software Engineer,"KA, India",2026-12-09,indeed-direct,https://paloaltonetworks.wd5.myworkdayjobs.com/hidden-private-pawn-temp-gateway-147258369/job/Office---India---Bangalore-Bagmane-Tech-Park/IT-Software-Engineer_JR-015272-1
-IBM,Application Developer-Experience Front End,"Bengaluru, India",2026-12-10,naukri-direct,https://careers.ibm.com/en_US/careers/JobDetail?jobId=141805&source=JB_Naukri
-IBM,Application Developer-Experience Front End,"Bengaluru, India",2026-12-10,naukri-direct,https://careers.ibm.com/en_US/careers/JobDetail?jobId=142800&source=JB_Naukri
-HR India Solutions,Front End Developer,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-hr-india-solutions-bengaluru-5-to-9-years-101226011985
-Net Connect,Front End Developer,"Bengaluru, India",2026-12-09,naukri,https://www.naukri.com/job-listings-front-end-developer-net-connect-bengaluru-6-to-8-years-091226056096
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5213880-S1912668_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5522554-S2013240_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-R1-S2060683_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5956484-S2078137_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5681613-S2059551_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396469-S1961695_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396613-S1961640_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5944311-S2078112_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5058476-S1873458_en&title=Custom+Software+Engineer&SRC=RECNau
-Cloud Raptor,Backend Software Engineer (Golang),"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-backend-software-engineer-golang-cloud-raptor-bengaluru-6-to-10-years-101226034652
-Everforth Quinnox,Software Engineer,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-engineer-everforth-quinnox-bengaluru-3-to-6-years-101226033462
-Deloitte US-India Offices,Big Commerce - Software Engineer,"Bengaluru, Hyderabad, Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-big-commerce-software-engineer-deloitte-us-india-offices-hyderabad-pune-bengaluru-4-to-9-years-220826014149
-Han Digital Solution,Python Software Developer,"Bengaluru, Kolkata, Hyderabad, India",2026-12-10,naukri,https://www.naukri.com/job-listings-python-software-developer-han-digital-solution-kolkata-hyderabad-bengaluru-8-to-17-years-101226026935
-Sirius Embedded Software (p),Software Developer - Embedded Android,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-developer-embedded-android-sirius-embedded-software-p-bengaluru-3-to-4-years-101226024940
-SecPod Careers,Full Stack Developer,"KA, India",2026-12-10,indeed-direct,https://secpod.keka.com/careers/jobdetails/173560?source=indeed%20job%20posts
-Avature,Java Developer,"KA, India",2026-12-10,indeed-direct,https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=12001&source=Indeed
-National Institute for Smart Government,Frontend Developer,"KA, India",2026-12-09,indeed-direct,https://saral.nisg.org/job-description?token=733b65b155faa99a735664dd
-TechorCoffee,Full Stack Web Developer,"KA, India",2026-12-09,indeed,https://in.indeed.com/viewjob?jk=25c36241b3eb9468
-PwC,IN_Senior Associate_Java Full Stack Developer_GCC_Advisory_Bangalore,"KA, India",2026-12-09,indeed-direct,https://pwc.wd3.myworkdayjobs.com/en-US/Global_Experienced_Careers/job/Bengaluru-Millenia/IN-Senior-Associate-SDET-D-A-Advisory-Bangalore_713712WD-1
-Bounteous,Fullstack Developer(React+Java),"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-fullstack-developer-react-java-bounteous-bengaluru-6-to-9-years-101226039636
-Alike Thoughts,AEM React Developer,"Bengaluru, Hyderabad, Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-aem-react-developer-alike-thoughts-hyderabad-pune-bengaluru-7-to-12-years-101226039608
-Hitachi Digital Services,JAVA + React Full Stack Developer,"Bengaluru, Hyderabad, Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-react-full-stack-developer-hitachi-digital-services-hyderabad-pune-bengaluru-6-to-9-years-101226039049
-Anlage Infotech,Full Stack Developer(Medplum),"Bengaluru, Pune, Chennai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-full-stack-developer-medplum-anlage-infotech-pune-chennai-bengaluru-7-to-12-years-101226037336
-Wipro,.NET Full stack,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-net-full-stack-wipro-bengaluru-6-to-9-years-101226036350
-"NTT DATA, Inc.",Java Full Stack Developer,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-ntt-data-inc-bengaluru-6-to-11-years-101226035166
-Clann Staffing,java backend developer,"KA, India",2026-12-10,indeed-direct,https://clannstaffing.hiresome.ai/apply_form/java-backend-developer-6b1a9d677b2c2abde4f250ca
-ROHDE & SCHWARZ GmbH & Co. KG,Software Developer MDM & DMS & Material Compliance,"KA, India",2026-12-10,indeed-direct,https://www.rohde-schwarz.com/de/karriere/stellenangebote/software-developer-mdm-dms-material-compliance_251563-1732932.html
-Dechub,Backend Developer,"KA, India",2026-12-09,indeed,https://in.indeed.com/viewjob?jk=cead062c54f3adff
-National Institute for Smart Government,Backend Developer,"KA, India",2026-12-09,indeed-direct,https://saral.nisg.org/job-description?token=42768fd80c721434dbf22a32
-Société Générale,Consultant Software Engineer - Java,"KA, India",2026-12-09,indeed-direct,https://careers.societegenerale.com/en/job-offers/consultant-software-engineer-java-26000NOI-en
-Qloron Technology,Java Backend Developer,"Bengaluru, India",2026-12-10,naukri-direct,https://qloron.keka.com/careers/jobdetails/173460
-Infosys,Java Backend Developer (Kafka)_2026,"Bengaluru, Hyderabad, Chennai, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-backend-developer-kafka-2026-infosys-hyderabad-chennai-bengaluru-5-to-10-years-091226057110
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5764091-S2078014_en&title=Custom+Software+Engineer&SRC=RECNau
-Wysa,Frontend Engineer,"Bengaluru, India",2026-12-10,naukri-direct,https://www.wysa.com/careers
-Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5684755-S2066467_en&title=Custom+Software+Engineer&SRC=RECNau
-Bank of America,Software Engineer II B - GBS IND,"TS, India",2026-12-09,indeed-direct,https://careers.bankofamerica.com/en-us/job-detail/26041891/software-engineer-ii-b-gbs-ind-hyderabad-india
-CTR Nexora,React Native Developer,"TS, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=a9e2d88963a9cbb0
-ServiceNow,Software Engineer - Fullstack,"TS, India",2026-12-09,indeed-direct,https://servicenow.avature.net/careersmarketplace/ApplicationMethods?jobId=6042&source=Indeed
-Sureify,Software Engineer – Full Stack (US Shift),"TS, India",2026-12-09,indeed-direct,https://grnh.se/zjd1ib0a8us
-Blue Yonder,"Software Engineer- ReactJS, Redux & Flux","Hyderabad, India",2026-12-10,naukri-direct,https://jda.wd5.myworkdayjobs.com/en-US/JDA_Careers/job/Hyderabad/Software-Engineer--ReactJS--Redux---Flux_263916
-Accenture,AI Native Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693088-S2060032_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-4917530-S1852292_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693174-S2060003_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693089-S2060031_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5524113-S2030855_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439580-S1980336_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5232949-S1928507_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5437002-S1977777_en&title=AI+Native+Software+Engineer&SRC=RECNau
-LETITBEX AI TECH SOLUTIONS,Compiler Software Engineer,"TS, India",2026-12-10,indeed-direct,https://letitbexai.keka.com/careers/jobdetails/100052?source=indeed%20job%20posts
-Bank of America,Software Engineer II B - GBS IND,"TS, India",2026-12-09,indeed-direct,https://careers.bankofamerica.com/en-us/job-detail/26041870/software-engineer-ii-b-gbs-ind-hyderabad-india
-Mitratech,"Software Engineer II, In Test","TS, India",2026-12-09,indeed-direct,https://grnh.se/i57et91w1us
-Accenture,AI Native Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693143-S2060013_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5401136-S1963156_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5503311-S2014462_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5329004-S1944303_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5464314-S2024726_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5376292-S1958439_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5503571-S2014463_en&title=Custom+Software+Engineer&SRC=RECNau
-Matrix Hr Technologies,Python Software Developer,"Hyderabad, India",2026-12-10,naukri,https://www.naukri.com/job-listings-python-software-developer-matrix-hr-technologies-hyderabad-7-to-10-years-101226027084
-Coforge,Software Engineer,"Hyderabad, Pune, Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-engineer-coforge-hyderabad-pune-bengaluru-6-to-9-years-101226023437
-Staffbee Solutions Pvt. Ltd,Software Developer,"TS, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=4483c51e7ccb76ad
-ARD Solutions,Java Full Stack Developer,"TS, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=c8702b3b24cc0d5c
-Uncle Sam Tours,Full Stack Web Developer (MERN Stack),"TS, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=a86c37ce18350f07
-Innovators Tech Solutions,Full Stack Developer,"TS, India",2026-12-09,indeed-direct,https://innovatorstech.com/careers/full-stack-developer/
-CGI,Java API Developer,"TS, India",2026-12-09,indeed-direct,https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0702&BRID=1357004&sbdid=936
-CRISIL,Java Full Stack Developer,"TS, India",2026-12-09,indeed-direct,https://career.crisil.com/crisil/jobview/java-full-stack-developer-hyderabad-telangana-india-2026091614184566
-FedEx,M9856: Full Stack Developer Advisor,"TS, India",2026-12-10,indeed-direct,https://careers.fedex.com/m9856-full-stack-developer-advisor/job/7F64B0D70E33B09011138739D430AF5D?utm_domicile=unspecified&utm_persona=unspecified&utm_trackedsource=srm_indeed_org&utm_subco=FECAMEA
-CRISIL,Java Full Stack Developer with TypeScript,"TS, India",2026-12-09,indeed-direct,https://career.crisil.com/crisil/jobview/java-full-stack-developer-hyderabad-telangana-india-2026101411500164
-CRISIL,Java Full Stack Developer with React,"TS, India",2026-12-09,indeed-direct,https://career.crisil.com/crisil/jobview/java-full-stack-developer-hyderabad-telangana-india-2026091614181320
-Virtusa,Java Full Stack _Hiring_ 6 Years To 13 yrs,"Hyderabad, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-full-stack-hiring-6-years-to-13-yrs-virtusa-hyderabad-6-to-11-years-101226039605
-Coforge,Java Full Stack Developer,"Hyderabad, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-coforge-hyderabad-5-to-7-years-101226039416
-IntraEdge Technology,Full-stack Developer,India,2026-12-10,naukri,https://www.naukri.com/job-listings-full-stack-developer-intraedge-technology-hyderabad-5-to-10-years-121126024396
-Naukri E Hire Campaign,Dot NET Full-Stack Developers - GEP,"Hyderabad, Navi Mumbai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-dot-net-full-stack-developers-gep-naukri-e-hire-campaign-hyderabad-navi-mumbai-2-to-7-years-101226027702
-Kairos Technologies,Full Stack .Net Developer_React,"Hyderabad, India",2026-12-10,naukri,https://www.naukri.com/job-listings-full-stack-net-developer-react-kairos-technologies-hyderabad-10-to-15-years-231026025352
-ADROITENT,Fullstack AWS Developer,"Hyderabad, Pune, Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-fullstack-aws-developer-adroitent-hyderabad-pune-bengaluru-7-to-12-years-101226027321
-Capgemini,Java Full Stack Developer II,"Hyderabad, Pune, Chennai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-ii-capgemini-hyderabad-pune-chennai-4-to-9-years-011226019725
-Clarity Technologies,Frontend Engineer,"Hyderabad, India",2026-12-10,naukri-direct,https://claritytech.io/career/#roles
-Vertisystem Inc,Frontend Developer,"Hyderabad, India",2026-12-10,naukri-direct,https://vertisystem.com/careers/
-QuinStreet,Backend Engineer– Java,"MH, India",2026-12-09,indeed-direct,https://grnh.se/i7kl1mif1us
-Experis,java developer with Azure Kubernetes Service,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-with-azure-kubernetes-service-experis-pune-7-to-9-years-101226021958
-Tata Consultancy Services,Java Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-tata-consultancy-services-pune-6-to-11-years-101226015083
-Zensar,Java Developer,"Pune, India",2026-12-10,naukri-direct,https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/153958
-Black And White Business Solutions,Java Developer,"Pune, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-developer-black-and-white-business-solutions-pune-8-to-13-years-091226052540
-Worldpay,Software Engineer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-engineer-worldpay-pune-5-to-8-years-101226024927
-Nexsys It,React / TypeScript Engineer,"Pune, India",2026-12-10,naukri-direct,https://nexsysit.co.in/careers
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5383591-S1962526_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396519-S1961727_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396807-S1961574_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396809-S1961573_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5627493-S2030930_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693296-S2065480_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5851344-S2073767_en&title=Custom+Software+Engineer&SRC=RECNau
-Bridgenext,Software Developer – Data Science / Machine Learning,"MH, India",2026-12-10,indeed-direct,https://indcareers-bridgenext.icims.com/jobs/11804/software-developer-%e2%80%93-data-science---machine-learning/job
-Design Bytes,Python and Embedded Software Engineer,"Pune(Baner), India",2026-12-10,naukri,https://www.naukri.com/job-listings-python-and-embedded-software-engineer-design-bytes-pune-3-to-5-years-101226018202
-Automationedge,Java Developer Fresher,"Pune, India",2026-12-10,naukri-direct,https://automationedge.com/careers/jobs/java-developer-fresher/
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5451812-S2034595_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5507684-S2007888_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5627334-S2031328_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5676785-S2061223_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5180905-S1905712_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5396429-S1961699_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5503572-S2014464_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5631155-S2031747_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Pune, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5499477-S2006671_en&title=Custom+Software+Engineer&SRC=RECNau
-GSPANN,Python Fullstack Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-python-fullstack-developer-gspann-pune-6-to-10-years-101226039816
-Navlakha Management Services,Frontend Engineer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-frontend-engineer-navlakha-management-services-pune-4-to-9-years-101226037896
-Entrata India,Software Engineer -PHP,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-engineer-php-entrata-india-pune-3-to-8-years-101226027798
-GSR Business Services,Backend Java Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-backend-java-developer-gsr-business-services-pune-5-to-6-years-101226027709
-Wissenpro It Solutions,Python Software Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-python-software-developer-wissenpro-it-solutions-pune-4-to-9-years-211026013088
-Tata Consultancy Services,React JS Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-react-js-developer-tata-consultancy-services-pune-6-to-11-years-101226022752
-metaruleX,Backend Developer,"MH, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=86227b887b2c79c0
-Citi,Java Fullstack Developer,"MH, India",2026-12-09,indeed-direct,https://jobs.citi.com/job/pune/java-fullstack-developer/287/104377875152
-Siemens Healthineers,Full Stack Java Developer,"MH, India",2026-12-10,indeed-direct,https://onehealthineers.wd3.myworkdayjobs.com/SHSJB/job/PUN-MIC-T-4/Full-Stack-Java-Developer_R-32358-1
-Capgemini,Java Full Stack Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-capgemini-pune-7-to-12-years-101226039481
-Only B2B,Fullstack Web Developer,"Pune(Viman Nagar), India",2026-12-10,naukri,https://www.naukri.com/job-listings-fullstack-web-developer-only-b2b-pune-1-to-3-years-101226039089
-Neoveda Technologies,Fullstack Engineer,"Pune, Chennai, Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-fullstack-engineer-neoveda-technologies-pune-chennai-bengaluru-7-to-12-years-101226031292
-Infosys,Java Backend Developer (Kafka)_2026,"Pune, Mohali, Chandigarh, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-backend-developer-kafka-2026-infosys-mohali-chandigarh-pune-5-to-10-years-091226057136
-Trackahead Automations,Java Developer,"Kolkata, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-trackahead-automations-kolkata-2-to-3-years-101226031548
-Evoke HR,Java Developer,"Chennai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-evoke-hr-chennai-4-to-8-years-101226027505
-HCLTech,Java Developer,"Chennai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-hcltech-chennai-6-to-10-years-101226024332
-Sightspectrum,Java Developer,"Navi Mumbai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-sightspectrum-navi-mumbai-2-to-5-years-101226023974
-HCLTech,Java Developer,"Chennai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-hcltech-chennai-6-to-11-years-101226022442
-Infosys,Java Developer,"Gurugram, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-infosys-gurugram-3-to-8-years-200326920121
-HCLTech,Java Developer,"Nagpur, India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-hcltech-nagpur-9-to-14-years-101226019439
-Clover Infotech,Java Developer,"Mumbai, Navi Mumbai, Mumbai (All Areas), India",2026-12-10,naukri,https://www.naukri.com/job-listings-java-developer-clover-infotech-mumbai-navi-mumbai-mumbai-all-areas-2-to-7-years-101226017674
-Adaptpa Technologies,Telecom Software Developer / Engineer,"Chennai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-telecom-software-developer-engineer-adaptpa-technologies-chennai-4-to-7-years-101226013920
-Bct Consulting,Java Developer,"Chennai, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-developer-bct-consulting-chennai-5-to-10-years-091226058826
-Jags Consulting Services Chennai,Software Developer,"Chennai, India",2026-12-09,naukri,https://www.naukri.com/job-listings-software-developer-jags-consulting-services-chennai-chennai-0-to-0-years-091226058644
-HCLTech,Java Developer - Nagpur,"Nagpur, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-developer-nagpur-hcltech-nagpur-4-to-9-years-091226057218
-Smarsh,Software Engineer II,"Remote, India",2026-12-10,indeed-direct,https://jobs.lever.co/smarsh/7488e85c-fe38-44d7-a7e6-336e69ce486d?lever-source=Indeed
-Accenture,Custom Software Engineer,"Gurugram, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5447168-S1995309_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Navi Mumbai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-R1-S1904898_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693098-S2060022_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5693196-S2059991_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5436585-S1978377_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5436478-S1977758_en&title=AI+Native+Software+Engineer&SRC=RECNau
-Accenture,AI Native Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5436275-S1977934_en&title=AI+Native+Software+Engineer&SRC=RECNau
-IBM,Application Developer-Experience Front End,"Mumbai, India",2026-12-10,naukri-direct,https://careers.ibm.com/en_US/careers/JobDetail?jobId=146509&source=JB_Naukri
-GE VERNOVA,Software Engineer,"Chennai, India",2026-12-09,naukri,https://www.naukri.com/job-listings-software-engineer-ge-renewable-energy-technologies-private-limited-chennai-3-to-5-years-091226947719
-Accenture,Custom Software Engineer,"Coimbatore, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-4916425-S1852019_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Navi Mumbai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5469804-S2007786_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5464606-S1994876_en&title=Custom+Software+Engineer&SRC=RECNau
-Accenture,Custom Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439228-S1980166_en&title=Custom+Software+Engineer&SRC=RECNau
-Premier Consultants,Software Engineer,"Mumbai, Thane, Mumbai (All Areas), India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-engineer-premier-consultants-mumbai-thane-mumbai-all-areas-7-to-12-years-101226037588
-Nxtwave Disruptive Technologies,.NET Software Developer,"Noida, India",2026-12-10,naukri,https://www.naukri.com/job-listings-net-software-developer-nxtwave-disruptive-technologies-noida-0-to-1-years-101226036255
-Jobsiq Talent Partners,Software Engineer,"Gurugram, India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-engineer-jobsiq-talent-partners-gurugram-10-to-14-years-101226035213
-metaruleX,Front End Developer,"Remote, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=e0a161165c1dc332
-Connectix-x Technology Solution,React Native Full-Stack AI Application Developer,"Remote, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=bc7ffed62c9a7d6a
-Aigrev.,AI Full Stack .Net ENGINEER,"Remote, India",2026-12-09,indeed,https://in.indeed.com/viewjob?jk=09f79fc265bf9e20
-Sporty Group,Weekend Backend Engineer,"Remote, India",2026-12-09,indeed-direct,https://grnh.se/vunym3f2teu
-Insight Global,Fullstack Developer,"Gurugram, India",2026-12-10,naukri,https://www.naukri.com/job-listings-fullstack-developer-insight-global-gurugram-5-to-6-years-101226039880
-Adecco India,Hiring Python Developer For Thane location- Third Party payroll,"Thane, India",2026-12-10,naukri,https://www.naukri.com/job-listings-hiring-python-developer-for-thane-location-third-party-payroll-adecco-india-thane-1-to-3-years-101226039526
-NeoSOFT,Mern Full Stack Developer,"Gurugram, India",2026-12-10,naukri,https://www.naukri.com/job-listings-mern-full-stack-developer-neosoft-gurugram-8-to-13-years-101226039082
-S&P Global Market Intelligence,Java Software Engineer II,"Chennai, India",2026-12-09,naukri,https://www.naukri.com/job-listings-java-software-engineer-ii-s-p-capital-iq-india-pvt-ltd-chennai-6-to-11-years-091226946376
-Accenture,Custom Software Engineer,"Chennai, India",2026-12-09,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5904606-S2074453_en&title=Custom+Software+Engineer&SRC=RECNau
+Walmart Labs,"Distinguished, Software Engineer",IN KA BANGALORE Home Office PTPP1,2026-12-11,workday,https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/IN-KA-BANGALORE-Home-Office-PTPP1/Distinguished--Software-Engineer_R-2676662-1
+Barclays,Software Engineer (API/Integration),"Pune, Gera Commerzone SEZ",2026-12-11,workday,https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer--API-Integration-_JR-0000125561-1
+Barclays,Customer Journey Labs Software Engineer - AVP,"Bengaluru, Maruthi Onyx - TESCO TSA",2026-12-11,workday,https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Customer-Journey-Labs-Software-Engineer---AVP_JR-0000133250-1
+Dentsu,Backend Software Engineer (Python),USA-Remote-Texas-CT,2026-12-10,workday,https://dentsuaegis.wd3.myworkdayjobs.com/DAN_GLOBAL/job/USA-Remote-Texas-CT/Backend-Software-Engineer--Python-_R1122826
+NCR Corporation,Software Engineer II,"CHENNAI, IND",2026-12-09,workday,https://ncr.wd1.myworkdayjobs.com/ext_apac/job/CHENNAI-IND/Software-Engineer-II_R0158563
+Amazon,"Software Engineer, DynamoDB Performance",,,crawler,https://atoz.amazon/en-us/jobs/job/10626282
+Apple,Software Developer Platform SRE,,,crawler,https://jobs.apple.com/en-us/details/200698625-3337/software-developer-platform-sre?team=SFTWR
+Apple,"Systems Software Engineer, Compute",,,crawler,https://jobs.apple.com/en-us/details/200699187-0836/systems-software-engineer-compute?team=SFTWR
+Apple,"Full Stack Engineer, Graphics, Games, and ML",,,crawler,https://jobs.apple.com/en-us/details/200680950-0836/full-stack-engineer-graphics-games-and-ml?team=MLAI
+Apple,"Software Engineer, Enterprise Technology Services",,,crawler,https://jobs.apple.com/en-us/details/200647370-0157/software-engineer-enterprise-technology-services?team=SFTWR
+Apple,Home Energy Software Engineer,,,crawler,https://jobs.apple.com/en-us/details/200693245-0836/home-energy-software-engineer?team=SFTWR
+Apple,"iOS Software Engineer Voice Input/Dictation, Siri Dictation",,,crawler,https://jobs.apple.com/en-us/details/200698868-0836/ios-software-engineer-voice-input-dictation-siri-dictation?team=SFTWR
+Cognizant,Java Developer,,,crawler,https://careers.cognizant.com/global-en/jobs/48021/java-developer/
+Cognizant,D365 CRM / Power Platform Developer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071661831/d365-crm-power-platform-developer/
+Cognizant,Microservices Engineer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071558551/microservices-engineer/
+Cognizant,D365 CRM / Power Platform Developer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071661832/d365-crm-power-platform-developer/
+EY,Offensive Security Automation Engineer,,,crawler,https://careers.ey.com/ey/job/Alpharetta-Offensive-Security-Automation-Engineer-GA-30009/1456868533/
+Grab,"Software Engineer, Backend - Payments",,,crawler,https://www.grab.careers/en/jobs/744000166598430/software-engineer-backend-payments/
+Intuitive,Technical Support Engineer,,,crawler,https://careers.intuitive.com/en/jobs/744000166585210/JOB223436/technical-support-engineer/
+Kaspersky,Professional Services Engineer,,,crawler,https://careers.kaspersky.com/vacancy/25984
+NASA,Safety Engineer (Direct Hire),,,crawler,https://nasa.usajobs.gov/job/895928600
+Segment,Software Engineer (L3),Engineering Remote - US,,crawler,https://jobs.twilio.com/careers/job/1099557627007
+Segment,Technical Support engineer 2,Customer Support Remote - Japan,,crawler,https://jobs.twilio.com/careers/job/1099557622542
+Wave,Product Engineer,,,crawler,https://www.wave.com/en/careers/job/6109405004/
+JENOPTIK,Frontend Developer,"Bengaluru, Karnataka, India",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4499164143
+Design Tokri,Frontend Developer,"Bengaluru, Karnataka, India",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4500122521
+Customertimes,JR-235714 React Developer Middle,"Bengaluru, Karnataka, India",2026-12-10,linkedin,https://www.linkedin.com/jobs/view/4499711540
+TalentRabbit,Associate Software Engineer,"Bengaluru, Karnataka, India",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4499141970
+Nordson Corporation,Software Engineer I,"Bengaluru, Karnataka, India",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4500103061
+Mydbops,Associate Software Developer,"Bengaluru, Karnataka, India",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4500152394
+Capgemini,Software Engineer,"Bengaluru, Karnataka, India",2026-12-11,linkedin,https://www.linkedin.com/jobs/view/4501357039
+JPMorganChase,Software Engineer II - Java/DevOps,"KA, India",2026-12-11,indeed-direct,https://JPMorganChase.contacthr.com/154503161
+Oracle,Platform Software Engineer (Java & Cloud/DevOps),"KA, India",2026-12-11,indeed-direct,https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/346271
+Marlabs,Java Developer,"Bengaluru, Mysuru, Pune, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-marlabs-mysuru-pune-bengaluru-6-to-8-years-111226037085
+Kryon knowledge works,Java Developer,"Bengaluru, Noida, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-kryon-knowledge-works-noida-bengaluru-5-to-7-years-111226035623
+Datamatics,Java Developer,"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-datamatics-bengaluru-1-to-6-years-111226029904
+Orcapod Consulting Services,Datacom  Java Developer,"Bengaluru, Chennai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-datacom-java-developer-orcapod-consulting-services-chennai-bengaluru-5-to-10-years-111226027058
+Millennium Consulting,"Software Engineer, Post-Trade Platform (Java/Angular)","Bengaluru, India",2026-12-11,naukri-direct,https://career.mlp.com/careers/job/755959686265?utm_source=naukri
+Zenith Consultants Software,Java Developer,"Bengaluru, Hyderabad, Chennai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-zenith-consultants-software-hyderabad-chennai-bengaluru-6-to-10-years-111226022080
+Wissen Technology,Java Developer,"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-wissen-technology-bengaluru-3-to-6-years-111226018914
+BT Group,Walk-in || Java Developer,"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-bt-group-bengaluru-2-to-5-years-111226016475
+CGI,Java FS Developer,"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-fs-developer-cgi-information-systems-and-management-consultants-bengaluru-5-to-8-years-111226915217
+CGI,Java FS Developer,"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-fs-developer-cgi-information-systems-and-management-consultants-bengaluru-5-to-8-years-111226915207
+Intellics Global Services,Java Developer,"Bengaluru, Hyderabad, Pune, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-intellics-global-services-hyderabad-pune-bengaluru-6-to-11-years-111226011007
+Optum,"Software Engineer with .Net, React, Azure and AI","KA, India",2026-12-11,indeed-direct,https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2406938&lang=en
+eBay,Software Engineer – ES Tools,"KA, India",2026-12-11,indeed-direct,https://jobs.ebayinc.com/us/en/job/R0077570
+Ivanti,iOS Software Engineer,"KA, India",2026-12-10,indeed-direct,https://grnh.se/3lul6e6h3us
+Société Générale,Specialist Software Engineer,"KA, India",2026-12-09,indeed-direct,https://careers.societegenerale.com/en/job-offers/specialist-software-engineer-1431-en
+Optum,"Software Engineer with .Net, React, Azure and AI","Bengaluru, India",2026-12-11,naukri-direct,https://ad.doubleclick.net/ddm/clk/630357151;437469774;r?https://careers.unitedhealthgroup.com/job/bengaluru/software-engineer-with-net-react-azure-and-ai/34088/104451017744?src=JB-22668&utm_source=naukri.com&utm_medium=job_posting&utm_campaign=India&utm_content=job_board&utm_term=437469774&ss=paid
+Echidna Software,Software Engineer,"Bengaluru(Domlur), India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-echidna-software-bengaluru-7-to-9-years-111226023606
+Royal Cyber,SFCC Frontend Developer,India,2026-12-11,naukri,https://www.naukri.com/job-listings-sfcc-frontend-developer-royal-cyber-bengaluru-5-to-10-years-111226022500
+N-hance,Software Engineer,"Bengaluru, India",2026-12-11,naukri-direct,https://nhance.ai/open-positions/software-engineer-mern-kafka-aws/
+F&F Consulting Services,Front End Developer,"Bengaluru, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-bengaluru-2-to-3-years-101226935472
+Cisco,"Software Engineer :: C/C++, Python scripting, L2/L3 Networking (9-12 Years)","KA, India",2026-12-11,indeed-direct,https://careers.cisco.com/global/en/job/2030789
+Persistent Systems,Python Automation engineer,"KA, India",2026-12-11,indeed-direct,https://careers.persistent.com/jobview/programmer-qa-india-bengaluru-2026112608325365
+SuperApp,"Software Engineer, Backend Core Services (Mid Level)","KA, India",2026-12-09,indeed-direct,https://grnh.se/7mfphjqa2us
+Motorola Solutions,"Software Engineer - (Go / Python, AWS / GCP)","Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-go-python-aws-gcp-motorola-solutions-kodiak-networks-india-private-limited-bengaluru-3-to-5-years-111226926357
+Motorola Solutions,"Software Engineer - (Go/Python, AWS )","Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-go-python-aws-motorola-solutions-kodiak-networks-india-private-limited-bengaluru-3-to-5-years-111226926333
+LTM Limited,.Net FullStack Developers,"KA, India",2026-12-10,indeed-direct,https://ltm.ripplehire.com/candidate/?token=ugbTO6VVj0wjhUEYzoiU&lang=en&source=INDEED&ref=INDEED#detail/job/907159
+Bajaj Finance,Software Engineer,"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-bajaj-finance-limited-bengaluru-2-to-4-years-111226928367
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5923153-S2078582_en&title=Custom+Software+Engineer&SRC=RECNau
+Unisys,Software Engineer,"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-unisys-bengaluru-3-to-5-years-111226036288
+HCLTech,Fullstack Developer,"Bengaluru, Noida, Pune, India",2026-12-11,naukri,https://www.naukri.com/job-listings-fullstack-developer-hcltech-noida-pune-bengaluru-3-to-5-years-111226035503
+Pump Academy,Full-Stack Software Engineer (CMMS & Industrial IoT),"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-full-stack-software-engineer-cmms-industrial-iot-pump-academy-bengaluru-3-to-6-years-111226030436
+VSR Infratech - Software Solutions,Software Engineer || Freshers Can Also Apply,India,2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-freshers-can-also-apply-vsr-infratech-software-solutions-bengaluru-0-to-5-years-111226028488
+Talentworq,Front End Developer,"KA, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=14002519eeacc941
+Sarthal Talent Partners,Java Backend Developer,"KA, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=fc25a2a80cee1cbe
+Cognizant,FullStack Developer (Java and Angular),"KA, India",2026-12-11,indeed-direct,https://careers.cognizant.com/global-en/jobs/20000406486/fullstack-developer-java-and-angular/
+RekNomics,"Full-Stack Developer, Product Engineering","KA, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=a58b34edb463be35
+Eastencher software pvt ltd,Front End Angular Developer,"KA, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=4b434112253d022a
+TES DB ACADEMY,Application Developer-Azure Cloud FullStack,"KA, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=548e34938f9182fd
+Techvisr,Backend Developer,"KA, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=843fe7010cf4bb4b
+Sumathi Healthcare Pvt. Ltd.,Full Stack Developer,"KA, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=591d22b92718db1d
+Uprise Labs Private Limited,Full Stack Developer,"KA, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=5a644415ae877384
+APPiLY Technologies,React Developer,"KA, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=98ed28b6410e2656
+Capgemini,.Net Fullstack with Azure OpenAI,"KA, India",2026-12-11,indeed-direct,https://www.capgemini.com/jobs/596115-en_GB_SAPBTP/
+Vikash Technologies,Full Stack Developer ( Node Js & React Js ),"KA, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=010c67a7761131f5
+HCLTech,Fullstack AI Developer,"Bengaluru, Chennai, Greater Noida, India",2026-12-11,naukri,https://www.naukri.com/job-listings-fullstack-ai-developer-hcltech-chennai-bengaluru-greater-noida-7-to-12-years-091226008201
+Codewalnut,Java Full Stack Developer (Spring Boot & React),"Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-spring-boot-react-codewalnut-bengaluru-4-to-7-years-111226039230
+Wipro,Job Opportunity-Java Full stack Developer+Quarkus+React-Wipro,"Bengaluru, Hyderabad, Chennai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-opportunity-java-full-stack-developer-quarkus-react-wipro-wipro-hyderabad-chennai-bengaluru-8-to-13-years-111226036529
+Peak Finder Consulting Chennai,Full Stack Developer,"Bengaluru, Hyderabad, Chennai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-full-stack-developer-peak-finder-consulting-chennai-hyderabad-chennai-bengaluru-5-to-7-years-111226030790
+eClerx,Core Java Backend Developer,"Bengaluru, Mumbai, Navi Mumbai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-core-java-backend-developer-eclerx-mumbai-navi-mumbai-bengaluru-3-to-8-years-111226016421
+Qloron Technology,Java Backend Developer,"Bengaluru, India",2026-12-11,naukri-direct,https://qloron.keka.com/careers/jobdetails/173519
+Customertimes,JR-235714 React Developer Middle,"KA, India",2026-12-10,indeed-direct,https://customertimes.careers-page.com/jobs/b01593b6-9e45-44ab-a633-1dfb0642753e?utm_medium=free_job_board&utm_source=indeed
+Google,"Software Engineer, Security/Privacy","TS, India",2026-12-11,indeed-direct,https://careers.google.com/jobs/results/142947946210435782-software-engineer/
+Capgemini Engineering,Software Engineer - OSS/BSS,"TS, India",2026-12-11,indeed-direct,https://www.capgemini.com/jobs/608770-en_GB_SAPBTP/
+Vanguard,Java Full Stack Engineer ||,"TS, India",2026-12-10,indeed-direct,http://www.vanguardjobs.com/job/24305379/java-full-stack-engineer-hyderabad-in/
+Talent Et Au Dela Management Consulting & Advisory,"Software Engineer - Java Full Stack (Java, Angular, AWS)","Hyderabad, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-java-full-stack-java-angular-aws-talent-et-au-dela-management-consulting-advisory-hyderabad-7-to-10-years-111226013786
+Knowledgesprint Technologies,Java Developer (Entry Level),"Hyderabad, India",2026-12-11,naukri-direct,https://knowledgesprint.com/careers
+F&F Consulting Services,Front End Developer,"Hyderabad, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-hyderabad-2-to-3-years-101226935478
+Ivanti,"Software Engineer - C++, Linux, Python, Network Security","Hyderabad, India",2026-12-11,naukri-direct,https://job-boards.greenhouse.io/a3c41b8b71eff8c4/jobs/8230051003
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5939804-S2078097_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5213855-S1912667_en&title=Custom+Software+Engineer&SRC=RECNau
+IBM,Advisory Software Developer (GUI),"Hyderabad, India",2026-12-11,naukri-direct,https://careers.ibm.com/en_US/careers/JobDetail?jobId=142416&source=JB_Naukri
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-10,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-4744388-S1846815_en&title=Custom+Software+Engineer&SRC=RECNau
+GE VERNOVA,Software Engineer Agile Process & Delivery,"Hyderabad, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-agile-process-delivery-ge-renewable-energy-technologies-private-limited-hyderabad-5-to-10-years-111226926744
+Clock Edge Technologies Pvt Lt,Application Developer – AWS Cloud Full Stack,"TS, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=71cba201c0974df3
+Opentext,Software Developer,"Hyderabad, India",2026-12-11,naukri-direct,https://careers.opentext.com/us/en/job/54331
+HCLTech,Java React Full stack Developer,"Hyderabad, Vijayawada, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-react-full-stack-developer-hcltech-vijayawada-hyderabad-8-to-12-years-101226020529
+HCLTech,Full stack Developer | In Person Interview -12 th Dec,"Hyderabad, Vijayawada, India",2026-12-11,naukri,https://www.naukri.com/job-listings-full-stack-developer-in-person-interview-12-th-dec-hcltech-vijayawada-hyderabad-7-to-12-years-091226029493
+Orcapod Consulting Services,Immediate FTE Hiring_.Net Full Stack Developer_Hyderabad,"Hyderabad, India",2026-12-11,naukri,https://www.naukri.com/job-listings-immediate-fte-hiring-net-full-stack-developer-hyderabad-orcapod-consulting-services-hyderabad-6-to-11-years-111226036031
+Infosys,Java Full Stack Developer(Angular/React)(6-15 years),"Hyderabad, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-angular-react-6-15-years-infosys-hyderabad-6-to-11-years-030826024220
+SRS Infoway,java & python developer,"Hyderabad, Pune, Delhi / NCR, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-python-developer-srs-infoway-hyderabad-pune-delhi-ncr-7-to-12-years-111226033706
+Primus Global Technologies,Java Backend Developer,"Hyderabad, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-backend-developer-primus-global-technologies-hyderabad-6-to-9-years-111226022113
+Virtusa,Java Application Developer,"Hyderabad, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-application-developer-virtusa-hyderabad-5-to-10-years-111226019375
+HSBC,Production support/Software Engineer,"MH, India",2026-12-11,indeed-direct,https://portal.careers.hsbc.com/careers/job/563774612749534
+Barclays,Software Engineer (API/Integration),"MH, India",2026-12-11,indeed-direct,https://search.jobs.barclays/job/pune/software-engineer-api-integration/13015/104465751504
+Barclays,Software Engineer - AI,"MH, India",2026-12-10,indeed-direct,https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104434276240
+Citi,Java Fullstack Developer,"MH, India",2026-12-10,indeed-direct,https://jobs.citi.com/job/pune/java-fullstack-developer/287/104417248960
+Crescendo Global Leadership Hiring India,Java Developer,"Pune, Mumbai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-crescendo-global-leadership-hiring-india-mumbai-pune-3-to-7-years-111226018391
+Primus Global Technologies,Walk-in || Java Developer,"Pune(Shivaji Nagar), India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-primus-global-technologies-pune-6-to-10-years-111226013321
+Qloron Technology,Java Developer,"Pune, India",2026-12-11,naukri-direct,https://qloron.keka.com/careers/jobdetails/173515
+Cyber Identity Solutions,Software Engineer - Java + Golang,"Pune, India",2026-12-11,naukri-direct,https://cyberidentitysolutions.com/careers/?job_id=z5G7h3l6a1kMvyS65NP3c1KMqZhWi8xw9EGB7zYHuaU=
+Barclays,Software Engineer AI,"MH, India",2026-12-11,indeed-direct,https://search.jobs.barclays/job/pune/software-engineer-ai/13015/104465753616
+NielsenIQ,"Software Engineer - Fullstack (.NET, React, Typescript & Azure)","MH, India",2026-12-11,indeed-direct,https://jobs.smartrecruiters.com/NielsenIQ/744000166653073-software-engineer-fullstack-net-react-typescript-azure-
+Global Payments,Associate Software Engineer,"MH, India",2026-12-11,indeed-direct,https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075295
+Global Payments,Software Engineer,"MH, India",2026-12-11,indeed-direct,https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Software-Engineer_R0075300
+Capgemini,Software Engineer(Front End Developer),"MH, India",2026-12-10,indeed-direct,https://www.capgemini.com/jobs/606788-en_GB_SAPBTP/
+Vodafone,Full Stack Developer (React & Web API) - VOIS,"MH, India",2026-12-10,indeed-direct,https://jobs.vodafone.com/careers/job/563018698489277?utm_source=indeed&domain=vodafone.com
+Bajaj Finance,Software Engineer,"Pune, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-bajaj-finance-limited-pune-2-to-7-years-111226927351
+Accenture,Custom Software Engineer,"Pune, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5851347-S2073770_en&title=Custom+Software+Engineer&SRC=RECNau
+F&F Consulting Services,Front End Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-pune-2-to-3-years-101226935479
+Global Payments,Associate Software Engineer,"MH, India",2026-12-11,indeed-direct,https://tsys.wd1.myworkdayjobs.com/TSYS/job/PUNE--INDIA/Associate-Software-Engineer_R0075299
+Global Payments,Software Developer,"Pune, India",2026-12-10,naukri,https://www.naukri.com/job-listings-software-developer-global-payments-pune-2-to-7-years-101226040376
+Bajaj Finance,Software Engineer,"Pune, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-bajaj-finance-limited-pune-4-to-9-years-111226929441
+Mukul Consultants,Java fullstack/Springboot/java leads/developers/Managers & Architects,"Pune, Hyderabad, Chennai, Bengaluru, Delhi / NCR, Mumbai (All Areas), India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-fullstack-springboot-java-leads-developers-managers-architects-mukul-consultants-hyderabad-pune-chennai-bengaluru-delhi-ncr-mumbai-all-areas-6-to-11-years-271225014703
+Accenture,Custom Software Engineer,"Pune, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5713366-S2064971_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5762441-S2068689_en&title=Custom+Software+Engineer&SRC=RECNau
+Ashra Technology,Java Developer,"MH, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=5a4a4b7a3c4a352b
+Citi,Java Developer,"MH, India",2026-12-11,indeed-direct,https://jobs.citi.com/job/pune/java-developer/287/104466067840
+Gephels System,Full Stack Developer,"MH, India",2026-12-10,indeed,https://in.indeed.com/viewjob?jk=4a9820b1b767bd0b
+Capgemini,Full Stack Developer,"MH, India",2026-12-10,indeed-direct,https://www.capgemini.com/jobs/606787-en_GB_SAPBTP/
+Citi,Junior Java Backend Developer,"MH, India",2026-12-10,indeed-direct,https://jobs.citi.com/job/pune/junior-java-backend-developer/287/104417259952
+Citi,Full stack Java developer,"MH, India",2026-12-10,indeed-direct,https://jobs.citi.com/job/pune/full-stack-java-developer/287/104417250224
+Citi,Full Stack Developer- Assistant Vice President,"MH, India",2026-12-11,indeed-direct,https://jobs.citi.com/job/pune/full-stack-developer-assistant-vice-president/287/104462241600
+Citi,Java API Developer- Vice President,"MH, India",2026-12-11,indeed-direct,https://jobs.citi.com/job/pune/java-api-developer-vice-president/287/104462241664
+Citi,Java Full Stack Developer- Vice President,"MH, India",2026-12-10,indeed-direct,https://jobs.citi.com/job/pune/java-full-stack-developer-vice-president/287/104417259744
+Filuet,Full-stack developer,"Pune, Chennai, Coimbatore, India",2026-12-11,naukri,https://www.naukri.com/job-listings-full-stack-developer-codersbrain-pune-chennai-coimbatore-7-to-7-years-111226032025
+TekPillar,Python Full Stack Developer,"Pune, Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-python-full-stack-developer-tekpillar-pune-bengaluru-5-to-10-years-111226025636
+TrueView HR Consulting,Full Stack Web Developer (Azure | Python Django | ReactJS),"Pune, Bengaluru, India",2026-12-11,naukri,https://www.naukri.com/job-listings-full-stack-web-developer-azure-python-django-reactjs-trueview-hr-consulting-pune-bengaluru-6-to-7-years-111226023909
+Newvision Softcom & Consultancy Pvt. Ltd,Junior React Developer,"MH, India",2026-12-11,indeed-direct,"https://careers-newvision.peoplestrong.com/api/cp/rest/altone/cp/job/NVS_JRD_1881971/v2?part=basic,organisational,descriprion&isReqId=false"
+Destinare services,"Software Engineer, Payments Industry — Expert Task Author","Remote, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=19969109116d0aee
+Nxtwave Disruptive Technologies,Software Developer,"Kakinada, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-developer-nxtwave-disruptive-technologies-kakinada-0-to-1-years-111226017137
+HCLTech,Java Developer,"Chennai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-hcltech-chennai-8-to-13-years-111226015768
+Airtel,Java Developer,"Gurugram, India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-developer-airtel-gurugram-3-to-5-years-090726015635
+F&F Consulting Services,Front End Developer,"Nagpur, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-nagpur-2-to-3-years-101226935503
+F&F Consulting Services,Front End Developer,"Lucknow, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-lucknow-2-to-3-years-101226935500
+F&F Consulting Services,Front End Developer,"Kochi, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-kochi-2-to-3-years-101226935498
+F&F Consulting Services,Front End Developer,"Coimbatore, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-coimbatore-2-to-3-years-101226935497
+F&F Consulting Services,Front End Developer,"Jaipur, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-jaipur-2-to-3-years-101226935492
+F&F Consulting Services,Front End Developer,"Surat, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-surat-2-to-3-years-101226935494
+F&F Consulting Services,Front End Developer,"Chandigarh, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-chandigarh-2-to-3-years-101226935490
+F&F Consulting Services,Front End Developer,"Ahmedabad, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-ahmedabad-2-to-3-years-101226935486
+F&F Consulting Services,Front End Developer,"Chennai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-chennai-2-to-3-years-101226935481
+F&F Consulting Services,Front End Developer,"Kolkata, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-kolkata-2-to-3-years-101226935483
+F&F Consulting Services,Front End Developer,"Mumbai, India",2026-12-10,naukri,https://www.naukri.com/job-listings-front-end-developer-f-f-consulting-services-mumbai-2-to-3-years-101226935475
+Destinare services,"Software Engineer, Inference Serving & Optimization — Expert Task Author/Reviewer","Remote, India",2026-12-11,indeed,https://in.indeed.com/viewjob?jk=3c797d5d89ca7f60
+Gebbs Healthcare Solutions,"Software Engineer – Data Science (Python, Generative AI & LLMs)","Navi Mumbai, India",2026-12-11,naukri,https://www.naukri.com/job-listings-software-engineer-data-science-python-generative-ai-llms-gebbs-healthcare-solutions-pvt-ltd-navi-mumbai-3-to-5-years-111226039214
+Canonical,Software Engineer - Python and K8s,India,2026-12-11,naukri-direct,https://job-boards.greenhouse.io/canonical/jobs/3752633
+Accenture,Custom Software Engineer,"Chennai, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5947888-S2078543_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Mumbai, India",2026-12-11,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5959934-S2078462_en&title=Custom+Software+Engineer&SRC=RECNau
+Computacenter,Urgent Hiring || Associate Software Developer (AI Engineer) || Noida,"Noida, India",2026-12-11,naukri,https://www.naukri.com/job-listings-urgent-hiring-associate-software-developer-ai-engineer-noida-computacenter-noida-3-to-5-years-111226039125
+Bahwan CyberTek,Java Full Stack Developer,"Mumbai(Churchgate), India",2026-12-11,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-bahwan-cybertek-mumbai-2-to-5-years-111226037173
+Sprinto,Full-Stack Engineer - Remote,"Remote, India",2026-12-10,indeed-direct,https://jobs.lever.co/Sprinto/ee4bc6df-2ada-447e-a407-904a3ef0cb9a?lever-source=Indeed
+Augusta HiTech Software,Node.Js Developer,"Remote, India",2026-12-10,indeed-direct,https://augustahitech.com/careers/Z1dCSGNwSDBjY2IySStFbjZRZTNhQT09
+HR Hai,Fullstack Developer - ( Java and Python Both),"New Delhi, Gurugram, Delhi / NCR, India",2026-12-11,naukri,https://www.naukri.com/job-listings-fullstack-developer-java-and-python-both-hr-hai-new-delhi-gurugram-delhi-ncr-4-to-9-years-111226039536
+HCLTech,HCL!Job opportunity Java full stack developer!! Face To Face interview,"Madurai, Vijayawada, India",2026-12-11,naukri,https://www.naukri.com/job-listings-hcl-opportunity-java-full-stack-developer-face-to-face-interview-hcltech-madurai-vijayawada-7-to-12-years-091226058698
+SRV Headhunt,"Frontend Developer (React / Next.js) AI engineering, Surat/Remote,","Surat, India",2026-12-11,naukri,https://www.naukri.com/job-listings-frontend-developer-react-next-js-ai-engineering-surat-remote-srv-headhunt-surat-5-to-10-years-111226021038
+TXR Ventures Llp,Front End Engineer,"Himayathnagar, India",2026-12-11,naukri,https://www.naukri.com/job-listings-front-end-engineer-txr-ventures-llp-himayathnagar-3-to-8-years-111226019170
+Accenture,Custom Software Engineer,"Mumbai, India",2026-12-10,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5921743-S2078402_en&title=Custom+Software+Engineer&SRC=RECNau
