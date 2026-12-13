@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>37 new jobs</title>
+<style>
+:root{--bg:#f3f4f6;--card:#fff;--tx:#111827;--mu:#6b7280;--bd:#e5e7eb;--ac:#4f46e5;--ln:#1d4ed8;--chip:#eef2ff;--chipx:#3730a3;--star:#fef3c7;--starx:#92400e}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--tx:#e6edf3;--mu:#8b949e;--bd:#30363d;--ac:#388bfd;--ln:#58a6ff;--chip:#12233f;--chipx:#79c0ff;--star:#3d2e00;--starx:#e3b341}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding-top:env(safe-area-inset-top,0)}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--bd);padding:12px 12px 8px}
+.wrap{max-width:720px;margin:0 auto}
+h1{font-size:19px;margin:0}.sub{color:var(--mu);font-size:12px;margin:2px 0 10px}
+.row{display:flex;gap:8px;align-items:center}
+input[type=search]{flex:1;min-width:0;padding:10px 12px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font-size:16px}
+.strip{display:flex;gap:6px;overflow-x:auto;padding:8px 0 2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid transparent;background:var(--chip);color:var(--chipx);border-radius:999px;padding:6px 12px;font:600 13px inherit;font-family:inherit;cursor:pointer;white-space:nowrap}
+.chip b{opacity:.7;font-weight:600}
+.chip.star{background:var(--star);color:var(--starx)}
+.chip.on{background:var(--ac);color:#fff}
+.chip.on b{opacity:.9}
+.lbl{font-size:11px;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.6px;margin-top:8px}
+.tog{flex:none}
+main{max-width:720px;margin:0 auto;padding:4px 12px 40px}
+h2{font-size:18px;margin:22px 0 8px;padding-bottom:6px;border-bottom:2px solid var(--ac)}
+h2 span{font-size:12px;color:var(--mu);font-weight:500;margin-left:6px}
+.co{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.ch{display:flex;align-items:center;gap:8px;font-size:15px}
+.ch i{width:24px;height:24px;border-radius:7px;color:#fff;font:700 12px/24px sans-serif;text-align:center;font-style:normal;flex:none}
+.mu{color:var(--mu);font-size:12px;font-weight:600}
+.role{padding:8px 0 0 32px}
+.role a{color:var(--ln);font-weight:600;text-decoration:none}
+.meta{font-size:12px;color:var(--mu);margin-top:2px}
+.pill{background:var(--star);color:var(--starx);border-radius:999px;padding:1px 7px;font-weight:600}
+.empty{text-align:center;color:var(--mu);padding:40px 0}
+#count{font-size:12px;color:var(--mu);margin-top:6px}
+button.link{background:none;border:0;color:var(--ac);font:600 12px inherit;font-family:inherit;cursor:pointer;padding:0 0 0 8px}
+</style></head><body>
+<header><div class="wrap">
+<h1>37 new jobs</h1><div class="sub">25 companies - 7 locations - 13 Dec 2026 - 2 duplicates merged</div>
+<div class="row"><input id="q" type="search" placeholder="Search company, role or location" autocomplete="off">
+<button class="chip tog star" id="feat">&#11088; Top picks</button></div>
+<div class="lbl">Location</div><div class="strip" id="cities"></div>
+<div class="lbl">Companies</div><div class="strip" id="cos"></div>
+<div id="count"></div>
+</div></header>
+<main id="list"></main>
+<noscript><p class="empty">Filters need JavaScript. Save this file and open it in Chrome or Safari.</p></noscript>
+<script>
+const J=[{"c": "AeroAegis", "ck": "aeroaegis", "t": "Python Developer", "l": "", "city": "Bengaluru", "p": "2026-12-13", "s": "LinkedIn", "u": "https://www.linkedin.com/jobs/view/4499595677", "n": 1, "e": "", "f": false}, {"c": "AGCO Corporation", "ck": "agco", "t": "Developer, Backend CPQ NM", "l": "", "city": "Bengaluru", "p": "2026-12-11", "s": "Career site", "u": "https://careers.agcocorp.com/job/Bengaluru-Developer%2C-Backend-CPQ-NM-KA/1438993800/", "n": 1, "e": "", "f": false}, {"c": "Aon", "ck": "aon", "t": "Mobile Software Engineer", "l": "", "city": "Bengaluru", "p": "2026-12-12", "s": "Career site", "u": "https://india-careers-aon.icims.com/jobs/114379/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f", "n": 1, "e": "", "f": false}, {"c": "BCG X", "ck": "bcg x", "t": "Delivery AI Software Engineer", "l": "", "city": "Bengaluru", "p": "2026-12-11", "s": "LinkedIn", "u": "https://www.linkedin.com/jobs/view/4475787757", "n": 1, "e": "", "f": false}, {"c": "BIG WINGS LLC", "ck": "big wings", "t": "Backend Developer", "l": "", "city": "Bengaluru", "p": "2026-12-13", "s": "Indeed", "u": "https://in.indeed.com/viewjob?jk=b6183c09f1f6d96f", "n": 1, "e": "", "f": false}, {"c": "Byteflow Innovations Private Limited", "ck": "byteflow innovations", "t": "Java Backend Engineer", "l": "", "city": "Bengaluru", "p": "2026-12-12", "s": "Indeed", "u": "https://in.indeed.com/viewjob?jk=df1b72c13231419b", "n": 1, "e": "", "f": false}, {"c": "Ericsson", "ck": "ericsson", "t": "DataRobot Platform L2 Operations Support Engineer", "l": "[\"Bangalore,India\"]", "city": "Bengaluru", "p": "", "s": "Crawler-Json", "u": "https://jobs.ericsson.com/careers?query=software+engineer&start=0&pid=563121777768253&sort_by=relevance", "n": 1, "e": "", "f": false}, {"c": "Ericsson", "ck": "ericsson", "t": "DevOps - MLOps - Release Engineer", "l": "[\"Chennai,Tamil Nadu,India\", \"Noida,U...", "city": "Bengaluru", "p": "", "s": "Crawler-Json", "u": "https://jobs.ericsson.com/careers?query=software+engineer&start=0&pid=563121777768253&sort_by=relevance", "n": 1, "e": "", "f": false}, {"c": "Ericsson", "ck": "ericsson", "t": "Packet Core Engineer", "l": "[\"Chennai,Tamil Nadu,India\", \"Noida,U...", "city": "Bengaluru", "p": "", "s": "Crawler-Json", "u": "https://jobs.ericsson.com/careers?query=software+engineer&start=0&pid=563121777768253&sort_by=relevance", "n": 1, "e": "", "f": false}, {"c": "Ericsson", "ck": "ericsson", "t": "Software Engineer", "l": "[\"Bangalore,India\"]", "city": "Bengaluru", "p": "", "s": "Crawler-Json", "u": "https://jobs.ericsson.com/careers?query=software+engineer&start=0&pid=563121777768253&sort_by=relevance", "n": 2, "e": "", "f": false}, {"c": "Golden Management Services", "ck": "golden management services", "t": "Software Developer", "l": "Bengaluru, Hyderabad, Pune", "city": "Bengaluru", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-software-developer-golden-management-services-hyderabad-pune-bengaluru-0-to-2-years-131226003343", "n": 1, "e": "0-2 yrs", "f": false}, {"c": "Hexaware Technologies", "ck": "hexaware", "t": "Walk-in || Java Full Stack Developer", "l": "", "city": "Bengaluru", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-java-full-stack-developer-hexaware-technologies-bengaluru-6-to-11-years-131226002779", "n": 1, "e": "6-11 yrs", "f": false}, {"c": "LTM", "ck": "ltm", "t": "Hiring For Java Angular FullStack Developer- Hyderabad/Bangalore/Pune", "l": "", "city": "Bengaluru", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-hiring-for-java-angular-fullstack-developer-hyderabad-bangalore-pune-ltm-bengaluru-5-to-10-years-131226004611", "n": 1, "e": "5-10 yrs", "f": false}, {"c": "LTM", "ck": "ltm", "t": "Python Developer", "l": "", "city": "Bengaluru", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-python-developer-ltm-bengaluru-5-to-10-years-131226004624", "n": 1, "e": "5-10 yrs", "f": false}, {"c": "Recruitly.io", "ck": "recruitly io", "t": "Backend Engineer (Web, APIs and Integrations)", "l": "", "city": "Bengaluru", "p": "2026-12-11", "s": "Career site", "u": "https://recruitly.io/careers?id=recr4d66c3982f034fa5a2c2fcb79a679a93", "n": 1, "e": "", "f": false}, {"c": "Sapient (publicissapient)", "ck": "sapient publicissapient", "t": ".Net Azure Full Stack Permanent Job", "l": "", "city": "Bengaluru", "p": "2026-12-12", "s": "Naukri", "u": "https://www.naukri.com/job-listings-net-azure-full-stack-permanent-sapient-publicissapient-bengaluru-4-to-8-years-121226016194", "n": 1, "e": "4-8 yrs", "f": false}, {"c": "Aplusa Technologies", "ck": "aplusa", "t": "Python Backend Developer-Trainee", "l": "", "city": "Hyderabad", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-python-backend-developer-trainee-aplusa-technologies-hyderabad-0-to-1-years-131226002938", "n": 1, "e": "0-1 yrs", "f": false}, {"c": "Aplusa Technologies", "ck": "aplusa", "t": "React JS Frontend Developer-Trainee", "l": "", "city": "Hyderabad", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-react-js-frontend-developer-trainee-aplusa-technologies-hyderabad-0-to-1-years-131226002960", "n": 1, "e": "0-1 yrs", "f": false}, {"c": "Infor", "ck": "infor", "t": "Software Engineer (Agentic AI, AWS, snowflake, MCP, Restful API)", "l": "", "city": "Hyderabad", "p": "2026-12-13", "s": "Career site", "u": "https://careers.infor.com/postings/370f6280-bdc8-4a18-be61-8da34be6cf7c?utm_medium=job_board&utm_source=indeed", "n": 1, "e": "", "f": false}, {"c": "Mouri Tech", "ck": "mouri tech", "t": "Forward Deployed Software Engineer", "l": "", "city": "Hyderabad", "p": "2026-12-12", "s": "Naukri", "u": "https://www.naukri.com/job-listings-forward-deployed-software-engineer-mouri-tech-hyderabad-8-to-15-years-121226015958", "n": 1, "e": "8-15 yrs", "f": false}, {"c": "Advaint Technologies Pvt. Ltd.", "ck": "advaint", "t": "Software Engineer (Full Stack Developer)", "l": "", "city": "Maharashtra", "p": "2026-12-12", "s": "Indeed", "u": "https://in.indeed.com/viewjob?jk=7b2f1e74da933e9d", "n": 1, "e": "", "f": false}, {"c": "Allata", "ck": "allata", "t": "Application Support Engineer (L2/L3) - .NET Fullstack", "l": "", "city": "Maharashtra", "p": "2026-12-11", "s": "Career site", "u": "https://jobs.lever.co/Allata/dc3a98e8-c789-4363-b74d-69eab457f87f", "n": 1, "e": "", "f": false}, {"c": "Dev Solutions", "ck": "dev solutions", "t": "Front End Developer", "l": "Gurugram", "city": "Delhi NCR", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-front-end-developer-dev-solutions-gurugram-3-to-6-years-061126017866", "n": 1, "e": "3-6 yrs", "f": false}, {"c": "Ericsson", "ck": "ericsson", "t": "DevOps - MLOps - Release Engineer", "l": "Chennai,Tamil Nadu,India + 4 more Pro...", "city": "Chennai", "p": "", "s": "Crawler", "u": "https://jobs.ericsson.com/careers/job/563121777731513", "n": 1, "e": "", "f": false}, {"c": "Ericsson", "ck": "ericsson", "t": "Packet Core Engineer", "l": "Chennai,Tamil Nadu,India + 5 more Ser...", "city": "Chennai", "p": "", "s": "Crawler", "u": "https://jobs.ericsson.com/careers/job/563121777082903", "n": 1, "e": "", "f": false}, {"c": "Ericsson", "ck": "ericsson", "t": "Software Engineer", "l": "[\"Chennai,Tamil Nadu,India\"]", "city": "Chennai", "p": "", "s": "Crawler-Json", "u": "https://jobs.ericsson.com/careers?query=software+engineer&start=0&pid=563121777768253&sort_by=relevance", "n": 1, "e": "", "f": false}, {"c": "Hexaware Technologies", "ck": "hexaware", "t": "Walk-in || Python Software Developer", "l": "", "city": "Chennai", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-python-software-developer-hexaware-technologies-chennai-6-to-11-years-131226002757", "n": 1, "e": "6-11 yrs", "f": false}, {"c": "Segment", "ck": "segment", "t": "Machine Learning Engineer L2", "l": "Engineering Remote - US", "city": "Remote", "p": "", "s": "Crawler", "u": "https://jobs.twilio.com/careers/job/1099557675240", "n": 1, "e": "", "f": false}, {"c": "Segment", "ck": "segment", "t": "Machine Learning Engineer L3", "l": "Engineering Remote - US", "city": "Remote", "p": "", "s": "Crawler", "u": "https://jobs.twilio.com/careers/job/1099557675238", "n": 1, "e": "", "f": false}, {"c": "Segment", "ck": "segment", "t": "Software Engineer (L2)", "l": "Engineering Remote - US", "city": "Remote", "p": "", "s": "Crawler", "u": "https://jobs.twilio.com/careers/job/1099557675237", "n": 1, "e": "", "f": false}, {"c": "Amazon", "ck": "amazon", "t": "Data Center Facility Engineer, Data Center Engineering Operations, AWS", "l": "", "city": "Other / unspecified", "p": "", "s": "Crawler", "u": "https://atoz.amazon/en-us/jobs/job/10627502", "n": 1, "e": "", "f": true}, {"c": "Cognizant", "ck": "cognizant", "t": "Full Stack Software Developer", "l": "", "city": "Other / unspecified", "p": "", "s": "Crawler", "u": "https://careers.cognizant.com/global-en/jobs/00071567991/full-stack-software-developer/", "n": 2, "e": "", "f": false}, {"c": "Coree Craft Labs", "ck": "coree craft labs", "t": "Embedded Software Engineer Trainee", "l": "Coimbatore(Malumichampatti)", "city": "Other / unspecified", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-embedded-software-engineer-trainee-coree-craft-labs-coimbatore-0-to-3-years-131226004096", "n": 1, "e": "0-3 yrs", "f": false}, {"c": "EY", "ck": "ey", "t": "CT_NITRO Experimental AI Engineer", "l": "", "city": "Other / unspecified", "p": "", "s": "Crawler", "u": "https://careers.ey.com/ey/job/Alpharetta-CT_NITRO-Experimental-AI-Engineer-GA-30009/1448516633/", "n": 1, "e": "", "f": false}, {"c": "EY", "ck": "ey", "t": "Service Delivery Center, Analyst Test and Quality Engineer", "l": "", "city": "Other / unspecified", "p": "", "s": "Crawler", "u": "https://careers.ey.com/ey/job/Raleigh-Service-Delivery-Center%2C-Analyst-Test-and-Quality-Engineer-NC-27612-2389/1448608933/", "n": 1, "e": "", "f": false}, {"c": "Jot Loveleen", "ck": "jot loveleen", "t": "Software Engineer", "l": "Ludhiana", "city": "Other / unspecified", "p": "2026-12-13", "s": "Naukri", "u": "https://www.naukri.com/job-listings-software-engineer-jot-loveleen-ludhiana-2-to-7-years-131226003793", "n": 1, "e": "2-7 yrs", "f": false}, {"c": "Verizon", "ck": "verizon", "t": "Forward Deployed AI Engineer", "l": "", "city": "Other / unspecified", "p": "", "s": "Crawler", "u": "https://mycareer.verizon.com/jobs/r-1103685/forward-deployed-ai-engineer/", "n": 1, "e": "", "f": false}],CITIES=[["Bengaluru", 16], ["Hyderabad", 4], ["Maharashtra", 2], ["Delhi NCR", 1], ["Chennai", 4], ["Remote", 3], ["Other / unspecified", 7]];
+const st={q:"",city:"",co:"",feat:false};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https?:\/\//i.test(u)?u:"#";
+const PAL=["#4f46e5","#0891b2","#059669","#d97706","#dc2626","#7c3aed","#db2777","#475569"];
+const color=s=>{let h=0;for(const ch of s)h+=ch.charCodeAt(0);return PAL[h%PAL.length]};
+function match(j,skipCo){
+  if(st.city&&j.city!==st.city)return false;
+  if(st.feat&&!j.f)return false;
+  if(!skipCo&&st.co&&j.ck!==st.co)return false;
+  if(st.q){const h=(j.c+" "+j.t+" "+j.l).toLowerCase();return st.q.split(/\s+/).every(w=>h.includes(w))}
+  return true;
+}
+function chips(){
+  $("#cities").innerHTML=[["",J.length]].concat(CITIES).map(a=>`<button class="chip${st.city===a[0]?" on":""}" data-city="${esc(a[0])}">${a[0]?esc(a[0]):"All"} <b>${a[1]}</b></button>`).join("");
+  const m=new Map();
+  J.filter(j=>match(j,true)).forEach(j=>{const o=m.get(j.ck)||{n:j.c,k:j.ck,c:0,f:j.f};o.c++;m.set(j.ck,o)});
+  const top=[...m.values()].sort((a,b)=>(b.f-a.f)||(b.c-a.c)||a.n.localeCompare(b.n));
+  $("#cos").innerHTML=top.map(o=>`<button class="chip${o.f?" star":""}${st.co===o.k?" on":""}" data-co="${esc(o.k)}">${o.f?"&#11088; ":""}${esc(o.n)} <b>${o.c}</b></button>`).join("");
+  $("#feat").classList.toggle("on",st.feat);
+}
+function list(){
+  const rows=J.filter(j=>match(j,false));
+  const filt=st.q||st.city||st.co||st.feat;
+  $("#count").innerHTML=rows.length+" of "+J.length+" jobs"+(filt?' <button class="link" id="clear">Clear filters</button>':"");
+  if(!rows.length){$("#list").innerHTML='<p class="empty">No jobs match. Try clearing a filter.</p>';return}
+  const byCity=new Map();
+  rows.forEach(j=>{if(!byCity.has(j.city))byCity.set(j.city,new Map());const m=byCity.get(j.city);if(!m.has(j.ck))m.set(j.ck,[]);m.get(j.ck).push(j)});
+  let h="";
+  byCity.forEach((cos,city)=>{
+    let n=0;cos.forEach(a=>n+=a.length);
+    h+=`<h2>${esc(city)}<span>${n} job${n>1?"s":""} &middot; ${cos.size} compan${cos.size>1?"ies":"y"}</span></h2>`;
+    cos.forEach(a=>{
+      const f=a[0];
+      h+=`<section class="co"><div class="ch"><i style="background:${color(f.c)}">${esc((f.c.match(/[A-Za-z0-9]/)||["?"])[0].toUpperCase())}</i><b>${esc(f.c)}</b>${f.f?" &#11088;":""}${a.length>1?`<span class="mu">&middot; ${a.length} roles</span>`:""}</div>`;
+      a.forEach(j=>{
+        const meta=[];
+        if(j.l)meta.push("&#128205; "+esc(j.l));
+        if(j.e)meta.push("&#128188; "+esc(j.e));
+        if(j.p)meta.push("&#128337; "+esc(j.p));
+        if(j.n>1)meta.push('<span class="pill">'+j.n+' openings</span>');
+        if(j.s)meta.push("via "+esc(j.s));
+        h+=`<div class="role"><a href="${esc(safe(j.u))}" target="_blank" rel="noopener">${esc(j.t)}</a><div class="meta">${meta.join(" &middot; ")}</div></div>`;
+      });
+      h+="</section>";
+    });
+  });
+  $("#list").innerHTML=h;
+}
+function render(){chips();list()}
+document.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.city!==undefined){st.city=b.dataset.city;st.co=""}
+  else if(b.dataset.co!==undefined){st.co=st.co===b.dataset.co?"":b.dataset.co}
+  else if(b.id==="feat"){st.feat=!st.feat}
+  else if(b.id==="clear"){st.q="";st.city="";st.co="";st.feat=false;$("#q").value=""}
+  else return;
+  render();window.scrollTo({top:0});
+});
+$("#q").addEventListener("input",e=>{st.q=e.target.value.trim().toLowerCase();render()});
+/* deep links from the email: page.html#city=Pune&feat=1&q=java */
+try{const p=new URLSearchParams(location.hash.slice(1));
+if(p.get("city"))st.city=p.get("city");
+if(p.get("feat"))st.feat=true;
+if(p.get("q")){st.q=p.get("q").toLowerCase();$("#q").value=p.get("q")}}catch(e){}
+render();
+</script></body></html>
