@@ -176,7 +176,8 @@
   "ats": null
  },
  "BambooHR": {
-  "ats": null
+  "ats": "greenhouse",
+  "slug": "bamboohr17"
  },
  "Automation Anywhere": {
   "ats": null
