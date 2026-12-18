@@ -27,7 +27,6 @@ Arista Networks	https://www.arista.com/en/careers
 Aujas	https://www.aujas.com/aujas-careers
 App Dynamics	https://www.appdynamics.com/company/careers/
 Atos	https://atos.net/en/careers
-BambooHR	https://www.bamboohr.com/careers/
 Automation Anywhere	https://www.automationanywhere.com/company/careers
 Avaya	https://www.avaya.com/en/careers/
 Bacancy Technology	https://www.bacancytechnology.com/career
