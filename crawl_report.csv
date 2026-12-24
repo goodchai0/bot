@@ -22,14 +22,14 @@ American express,error:TimeoutError,0,0
 Amway,ok,0,0
 App Dynamics,ok,0,0
 AppInventiv,ok,0,0
-Apple,error:TimeoutError,0,0
+Apple,ok,9,6
 Aptiv,ok,25,4
 Arcesium,ok,0,0
 Ardentisys,ok,0,0
 Arista Networks,ok,0,0
 Aryaka networks,ok,11,3
-Asteria Aerospace Ltd,ok,0,5
-Ather Energy,ok,0,0
+Asteria Aerospace Ltd,ok,0,6
+Ather Energy,error:TimeoutError,0,0
 Atlassian,error:TimeoutError,0,0
 Atos,ok,0,0
 Aujas,ok,0,0
@@ -38,9 +38,9 @@ Avaya,ok,0,10
 BARC India,ok,0,0
 BMC Software,ok,0,0
 BNY Mellon,ok,0,0
-BPL India,error:Error,0,0
+BPL India,ok,0,0
 BYJU’S,ok,0,0
-Bacancy Technology,error:TimeoutError,0,0
+Bacancy Technology,ok,12,12
 Bain & Co,error:TimeoutError,0,0
 BankBazar,ok,0,0
 Better,error:AttributeError,0,0
@@ -60,24 +60,24 @@ ByteDance,ok,0,0
 Byteridge,ok,0,0
 CGI Group,ok,100,0
 COSGrid,ok,0,0
-Canva,ok,36,0
+Canva,error:TimeoutError,0,0
 Capgemini,error:TimeoutError,0,0
 Capillary,error:TimeoutError,0,0
 Capita,ok,0,0
 CarDekho,ok,0,0
 CarWale,ok,0,0
-Cargill,ok,3,1
+Cargill,ok,3,0
 CasaOne,ok,0,0
-CashFree,error:TimeoutError,0,0
+CashFree,ok,0,0
 Cerner,error:TimeoutError,0,0
 Chargebee,error:TimeoutError,0,0
 Chronus,ok,0,0
 Cimpress,ok,3,0
-Cisco,ok,2,0
+Cisco,error:TimeoutError,0,0
 ClearTax,ok,0,0
 ClearTrip,ok,0,0
 CodingNinjas,ok,0,0
-Cognizant,ok,65,22
+Cognizant,ok,75,25
 Cognologix,ok,0,0
 Cohesity,ok,0,0
 CoinDCX,error:TimeoutError,0,0
@@ -101,28 +101,28 @@ Datamatics,ok,0,0
 Dataminr,ok,0,0
 Delhivery,ok,0,0
 Dell,ok,0,0
-Deloitte,ok,9,0
+Deloitte,ok,10,0
 Delta Air Lines,ok,0,0
 Deutsche Bank,ok,0,0
 Dhruva Space,ok,0,0
 Diebold,ok,0,0
-DigitalOcean,ok,0,9
-DoorDash,ok,31,0
+DigitalOcean,error:TimeoutError,0,0
+DoorDash,ok,6,0
 Drift,ok,0,0
 Dunzo,error:Error,0,0
 EA Games,error:Error,0,0
 EY,ok,50,2
-Ericsson,ok,36,6
+Ericsson,ok,33,6
 Etsy,ok,6,0
 Eventbrite,ok,5,20
 Evernote,ok,5,10
-Experian,ok,23,0
+Experian,ok,24,0
 Facebook,ok,0,0
 Fidelity investments,ok,20,0
 Fingent,ok,5,0
 FireEye,ok,0,0
 Fischer Jordan,error:Error,0,0
-Flatworld Solutions,ok,0,0
+Flatworld Solutions,ok,12,5
 Flipkart,ok,0,0
 Flytxt,error:Error,0,0
 Frappe Technologies,error:TimeoutError,0,0
@@ -140,21 +140,21 @@ GlobalLogic,ok,0,0
 GoDigit,ok,0,0
 Goibibo,error:Error,0,0
 Gojek,ok,0,0
-Goldman Sachs,ok,1,0
+Goldman Sachs,ok,3,16
 Google,ok,2,0
 Grab,ok,143,10
 GreyOrange,ok,0,1
 HERE,ok,0,0
 HSBC,ok,0,0
-Hackerearth,ok,0,4
+Hackerearth,ok,0,47
 Hashedin,ok,0,0
 HashiCorp,ok,0,0
 HealthAsyst,ok,0,0
 Healthify me,ok,0,0
-Hewlett-Packard,ok,33,0
+Hewlett-Packard,ok,38,0
 Hinge,error:Error,0,0
 Hiring Plug,ok,0,0
-Honeywell,ok,0,0
+Honeywell,error:Error,0,0
 HubSpot,ok,6,0
 Hyperlink InfoSystem,ok,2,0
 Hyundai,ok,0,0
@@ -170,16 +170,16 @@ Informatica,ok,0,0
 Infosys,ok,0,0
 Innoviti,error:TimeoutError,0,0
 Intuit,error:TimeoutError,0,0
-Intuitive,ok,143,17
+Intuitive,ok,144,17
 Ipreo,ok,0,0
 Ivy Mobility,ok,0,0
-J.P. Morgan Chase,ok,0,0
+J.P. Morgan Chase,error:TimeoutError,0,0
 JP Morgan,error:TimeoutError,0,0
 John Deere,ok,0,10
 KPIT,ok,0,0
 KPMG,ok,0,0
-KTM,ok,22,3
-Kaleyra,ok,0,2
+KTM,ok,27,3
+Kaleyra,ok,0,0
 Kalido,error:Error,0,0
 Karix,ok,0,0
 Kaspersky,ok,15,1
@@ -191,7 +191,7 @@ Knime,ok,6,0
 Kodak,ok,26,1
 Korn Ferry,ok,1,0
 Lacework,error:TimeoutError,0,0
-Lam Research,ok,38,0
+Lam Research,ok,36,0
 Langoor,ok,0,0
 LatentView Analytics,ok,0,0
 Lenovo,ok,28,4
@@ -199,7 +199,7 @@ Lenskart,ok,74,7
 Leverage Edu,ok,0,0
 Licious,error:TimeoutError,0,0
 Linktree,ok,0,0
-LogiNext,ok,44,13
+LogiNext,ok,44,11
 Looker,ok,0,0
 Lowe's,ok,0,0
 Lumen,ok,0,0
@@ -220,14 +220,14 @@ Medlife,error:Error,0,0
 Mercedes-Benz,ok,0,0
 Merck,ok,0,0
 Microsoft,ok,0,0
-Miko,error:TimeoutError,0,0
+Miko,ok,4,1
 Mindfire Solutions,ok,0,0
-Mphasis,ok,10,5
+Mphasis,ok,10,9
 Mu Sigma,ok,0,0
 Mudrex,ok,0,0
 MulticoreWare,ok,11,6
 Myntra,ok,0,0
-NASA,ok,15,1
+NASA,ok,13,1
 NEETprep,ok,0,0
 Nagarro,ok,0,0
 Narayana Group,ok,10,0
@@ -244,9 +244,9 @@ Ola Cabs,ok,0,0
 Omnicell,ok,26,1
 OnePlus,ok,0,0
 Onmobile,ok,0,0
-OpenText,ok,22,0
+OpenText,ok,13,0
 Opendoor,error:TimeoutError,0,0
-Optum,ok,29,7
+Optum,ok,30,7
 Oracle,error:TimeoutError,0,0
 Orange,ok,0,0
 Orient Electric,error:TimeoutError,0,0
@@ -269,7 +269,7 @@ PwC,error:TimeoutError,0,0
 Pyxis,ok,5,0
 QikPod,error:Error,0,0
 QuEST Global,error:TimeoutError,0,0
-Qualcomm,ok,38,55
+Qualcomm,ok,39,59
 Qualitest,error:Error,0,0
 Quick Ride,ok,0,0
 Quintype,ok,0,0
@@ -291,11 +291,11 @@ Rupifi,ok,0,0
 SAP Labs,ok,0,0
 Salesforce,ok,0,0
 Sanofi,ok,0,0
-Schlumberger,ok,0,4
+Schlumberger,ok,0,0
 Schneider Electric,ok,0,0
 Scripbox,ok,1,1
 Seagate,ok,0,0
-Segment,ok,32,27
+Segment,ok,31,27
 Sennheiser,ok,0,0
 ServiceNow,ok,0,0
 ShareChat,ok,0,0
@@ -306,13 +306,13 @@ Signify,ok,0,0
 SilverPush,error:TimeoutError,0,0
 Simpl,ok,0,0
 Simplilearn,error:TimeoutError,0,0
-Sirion Labs,error:TimeoutError,0,0
+Sirion Labs,ok,8,0
 Skedulo,ok,0,0
 Skillate,error:Error,0,0
 Skylark Drones,ok,0,5
 SlicePay,ok,0,6
 SmartServ,error:Error,0,0
-Snap,ok,39,3
+Snap,ok,41,3
 Softcell,ok,0,0
 Softdel Systems,ok,8,0
 Softura,error:TimeoutError,0,0
@@ -367,8 +367,8 @@ Tonbo Imaging,ok,0,0
 Tonetag,ok,0,0
 Trantor,ok,2,0
 Traveloka,ok,0,0
-Trax,error:TimeoutError,0,0
-Tredence,error:TimeoutError,0,0
+Trax,ok,0,0
+Tredence,ok,1,1
 Trello,error:TimeoutError,0,0
 Tresata,ok,0,0
 Tricog Health Services,ok,6,0
@@ -380,7 +380,7 @@ Tyfone,ok,3,0
 Tyroo,ok,0,0
 Uber,ok,1,0
 Udaan,error:TimeoutError,0,0
-United Health Group,ok,29,7
+United Health Group,ok,30,7
 Unity Technologies,ok,0,0
 Unschool,ok,0,0
 UpGrad,ok,0,0
@@ -393,31 +393,31 @@ ValueLabs,ok,0,0
 Vedantu,ok,0,0
 Vehant Technologies,ok,16,0
 Verificient Technologies,ok,0,0
-Verizon,ok,15,4
+Verizon,ok,14,5
 Verloop,error:TimeoutError,0,0
 Vestas,error:TimeoutError,0,0
 Vestige Marketing,ok,0,0
-Vi,ok,17,0
+Vi,ok,16,0
 Vidhema Technologies,ok,0,0
 Vidooly,ok,0,0
 Vimeo,ok,0,0
 Virsec,ok,0,0
 Virtusa,ok,0,0
-Volvo,ok,29,0
+Volvo,ok,30,0
 Vymo,ok,0,0
 WNS,ok,0,0
-Wadhwani AI,ok,53,4
-Wave,ok,72,1
+Wadhwani AI,ok,52,4
+Wave,ok,73,1
 Wayfair,error:TimeoutError,0,0
 WealthEngine,ok,0,0
 Wealthy,ok,0,0
 Westpac Group,ok,0,0
-Whatfix,ok,23,4
+Whatfix,ok,24,4
 Wingify,ok,4,5
 Winjit Technologies,ok,0,0
 Wipro,ok,20,9
 WorkIndia,ok,1,5
-Xactly Corporation,error:TimeoutError,0,0
+Xactly Corporation,timeout,0,0
 Xiaomi,ok,0,0
 Xoxoday,ok,0,1
 Xpheno,ok,0,0
