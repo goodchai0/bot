@@ -1,25 +1,122 @@
 company,title,location,posted,source,url
-Boeing,Software Engineer,2 Locations,2026-12-19,workday,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Bristol-UK/Software-Engineer_JR2026530092-1
-Boeing,Software Engineer,2 Locations,2026-12-17,workday,https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/GBR---Bristol-UK/Software-Engineer_JR2026530089-2
-Cognizant,Healthcare QA Automation Engineer – Claims & EDI,,,crawler,https://careers.cognizant.com/global-en/jobs/00071545782/healthcare-qa-automation-engineer-claims-edi/
-Arohana Tech Solutions Private Limited,Python Agentic AI Developer,"Bengaluru, Karnataka, India",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4505286505
-LSEG,Software Engineer,"Bengaluru, Karnataka, India",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4481352361
-Cisco,"Software Engineer (Python, Go, Ansible | 8-12 yrs)","Bengaluru, Karnataka, India",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4490326333
-IDFC FIRST Bank,Backend Engineer - AI Labs,"Bengaluru, Karnataka, India",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4455402531
-Cisco,Software Engineer (RubyOnRails/Python),"Bengaluru, Karnataka, India",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4474589476
-Fractal,Fullstack Developer,"Bengaluru, Karnataka, India",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/3631867155
-Scoutit,Software Engineer,"Bengaluru, Karnataka, India",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4505284426
-Solventum,Advanced Software Developer,"Bengaluru, Karnataka, India",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4405875019
-Motive,Software Engineer (Backend),"Bengaluru, Karnataka, India",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4480040032
-Super Trading App,Full Stack Engineer,"Bengaluru, Karnataka, India",2026-12-25,linkedin,https://www.linkedin.com/jobs/view/4505257127
-ITC Infotech,Java Developer - L3 Support,"Bengaluru, India",2026-12-26,naukri,https://www.naukri.com/job-listings-java-developer-l3-support-itc-infotech-bengaluru-4-to-8-years-261226007552
-Anand Enterprises,Software Developer,"Bengaluru, Hyderabad, Pune, India",2026-12-26,naukri,https://www.naukri.com/job-listings-software-developer-anand-enterprises-hyderabad-pune-bengaluru-0-to-2-years-261226006237
-Raana Semiconductors Pvt Ltd,Software Engineer-Industrial Software & Semiconductor Equipment,"TN, India",2026-12-26,indeed,https://in.indeed.com/viewjob?jk=e5d41a5589bb10fe
-HCLTech,Walk-in || JAVA Developer (JAVA & Kafka),"Hyderabad, Chennai, India",2026-12-26,naukri,https://www.naukri.com/job-listings-java-developer-java-kafka-hcltech-hyderabad-chennai-9-to-14-years-261226007550
-VIPRA FINCORP,Associate Software Engineer - Java Full Stack,"Hyderabad(New Bowenpally), India",2026-12-26,naukri,https://www.naukri.com/job-listings-associate-software-engineer-java-full-stack-vipra-fincorp-hyderabad-0-to-2-years-261226004502
-Movate Technologies,Software Engineer,"Hyderabad, Chennai, Bengaluru, India",2026-12-26,naukri,https://www.naukri.com/job-listings-software-engineer-movate-technologies-hyderabad-chennai-bengaluru-0-to-0-years-261226006596
-Valuelabs,Software Engineer,"Dubai, India",2026-12-26,naukri,https://www.naukri.com/job-listings-software-engineer-valuelabs-dubai-5-to-8-years-261226007032
-BharatHire.Com Private Limited,Embedded Software Developer,"Pune, Bengaluru, India",2026-12-26,naukri,https://www.naukri.com/job-listings-embedded-software-developer-bharathire-com-private-limited-pune-bengaluru-3-to-8-years-010826000146
-K P Information Systems,.NET Full Stack Developer,"MH, India",2026-12-26,indeed,https://in.indeed.com/viewjob?jk=fe0014caa4a74b11
-Technology Next,Java Full Stack Developer,"MH, India",2026-12-26,indeed,https://in.indeed.com/viewjob?jk=da1aaab931283db2
-Scholarship Wallah,Software Engineer,"Remote, India",2026-12-27,indeed,https://in.indeed.com/viewjob?jk=04796c4f04a0a140
+Cognizant,Automotive Design Release Engineer,,,crawler,https://careers.cognizant.com/global-en/jobs/00071466141/automotive-design-release-engineer/
+Kaspersky,Developer C# (Expert Systems Infrastructure Development Group),,,crawler,https://careers.kaspersky.com/vacancy/26138
+Qualcomm,Software Development Engineer - Full Stack and AI Applications,"Bangalore, India Software Engineering",,crawler,https://careers.qualcomm.com/careers/job/446722986773
+Qualcomm,Synthesis Engineer,"Bangalore, India ASICS Engineering",,crawler,https://careers.qualcomm.com/careers/job/446722995032
+Qualcomm,SoC Physical Design Engineer,"Bangalore, India ASICS Engineering",,crawler,https://careers.qualcomm.com/careers/job/446722378421
+Qualcomm,Databricks Full Stack AI Developer,"Hyderabad, Telangāna, India + 1 more IT Software Developer",,crawler,https://careers.qualcomm.com/careers/job/446720751091
+Wipro,Software Engineer,,,crawler,https://careers.wipro.com/job/Software-Engineer/230278-en_US
+Zenq,24815 - Test Automation and Software development,,,crawler,https://careers.quality-ai.com/job/Petach-_-Tikva-24815-Test-Automation-and-Software-development/62681644/
+Recrui8,Backend Developer - Java & Spring Boot Engineering,"Bengaluru, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4506679380
+Flexton Inc.,Java AI Engineer,"Bangalore Urban, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4506694255
+Airties,Software Engineer (Full Stack Java),"Bengaluru, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4504771866
+JFrog,Software Engineer (Java/Go),"Bengaluru, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4505550136
+Infosys,Java SpringBoot AWS Developer,"Bengaluru East, Karnataka, India",2026-12-27,linkedin,https://www.linkedin.com/jobs/view/4505513275
+Infosys,Java Fullstack Developer,"Bengaluru East, Karnataka, India",2026-12-27,linkedin,https://www.linkedin.com/jobs/view/4505507481
+Innova ESI,"React Developer with ReactJS 18 ( 10+ Yrs, React 18, Material UI, React Hook Form, React Query, Redux Toolkit ,Java Script and Typescript, MUI , Jest, Git source control )","Bengaluru, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4506690204
+Innova ESI,React Developer| Location: Bangalore / Hyderabad| Immediate Joiner | Experience- 10+Year,"Bangalore Urban, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4506680420
+Real Jobs Consulting Services,React Native Developer,Greater Bengaluru Area,2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4505551403
+PhonePe,Software Engineer - React Native,"Bengaluru, Karnataka, India",2026-12-26,linkedin,https://www.linkedin.com/jobs/view/4463008081
+AeroAegis,Python Developer,"Bengaluru, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4505559176
+Innova ESI,Full Stack Developer – React.js & Python,"Bengaluru, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4506689186
+Innova ESI,Full Stack Developer,"Bengaluru, Karnataka, India",2026-12-28,linkedin,https://www.linkedin.com/jobs/view/4506683301
+EXL,GCP Backend Developer / Engineer,"Bengaluru, Karnataka, India",2026-12-27,linkedin,https://www.linkedin.com/jobs/view/4446725287
+Scoutit,Software Engineer,"Bengaluru, Karnataka, India",2026-12-27,linkedin,https://www.linkedin.com/jobs/view/4505519558
+JFrog,Software Engineer (Java/Go),"KA, India",2026-12-28,indeed-direct,https://grnh.se/m3pgeggx1us
+Apexon,Java Developer Cum L3 Support,"Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-l3-support-apexon-bengaluru-6-to-9-years-161026020804
+Smart Ims,Java Developer,"Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-smart-ims-bengaluru-3-to-5-years-281226008057
+Info Edge,Java Developer,"Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-info-edge-bengaluru-3-to-7-years-281226006868
+CDT,Java Developer,"Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-cdt-bengaluru-4-to-8-years-281226001273
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5438882-S1980162_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,AI Native Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439663-S1980070_en&title=AI+Native+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439467-S1980403_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439465-S1980517_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439456-S1980289_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5814255-S2072459_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439199-S1980296_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5823536-S2076261_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5810321-S2076789_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5440286-S1980423_en&title=Custom+Software+Engineer&SRC=RECNau
+Creative Hands HR,Software Engineer,"Bengaluru, Hyderabad, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-software-engineer-creative-hands-hr-hyderabad-chennai-bengaluru-0-to-2-years-281226004003
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5083532-S1885018_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5808172-S2072711_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439312-S1980478_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5774097-S2069614_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5783852-S2076368_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5897006-S2076498_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5786080-S2076070_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5968228-S2081334_en&title=Custom+Software+Engineer&SRC=RECNau
+Airties,Software Engineer (Full Stack Java),"Bengaluru(Manayata Tech Park), India",2026-12-28,naukri,https://www.naukri.com/job-listings-software-engineer-full-stack-java-airties-bengaluru-3-to-7-years-281226010045
+Kaveri Retail Solutions,i248 Software Engineer,"Bengaluru(Devanahalli Road), India",2026-12-28,naukri,https://www.naukri.com/job-listings-i248-software-engineer-kaveri-retail-solutions-bengaluru-1-to-4-years-281226009665
+LTM,Full stack engineer Software engineering,"Bengaluru, Pune, Mumbai (All Areas), India",2026-12-28,naukri,https://www.naukri.com/job-listings-full-stack-engineer-software-engineering-ltm-pune-bengaluru-mumbai-all-areas-5-to-8-years-281226009560
+Infosys,Java Developer- Angular (Hyderabad),"Bengaluru, Pune, Gurugram, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-angular-hyderabad-infosys-pune-gurugram-bengaluru-5-to-9-years-110326030713
+Infosys,Java React fullstack developer,"Bengaluru, Hyderabad, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-react-fullstack-developer-infosys-hyderabad-chennai-bengaluru-3-to-6-years-180325014134
+Wipro,Job Opportunity_Java Full stack +AI_Wipro,"Bengaluru, Hyderabad, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-opportunity-java-full-stack-ai-wipro-wipro-hyderabad-chennai-bengaluru-7-to-12-years-281226010030
+LTM,Fullstack Engineer,"Bengaluru, Pune, Mumbai (All Areas), India",2026-12-28,naukri,https://www.naukri.com/job-listings-fullstack-engineer-ltm-pune-bengaluru-mumbai-all-areas-8-to-12-years-281226009976
+GSN Consulting,Java Full Stack Developer (AI)- Bangalore,"Bengaluru, Hyderabad, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-ai-bangalore-gsn-consulting-hyderabad-chennai-bengaluru-4-to-8-years-281226009844
+Altimetrik,Dot Net Fullstack Developer,"Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-dot-net-fullstack-developer-altimetrik-bengaluru-5-to-9-years-281226009534
+Roundsms Marketing Solutions,Full Stack Engineer,"Bengaluru(Koramangala), India",2026-12-28,naukri,https://www.naukri.com/job-listings-full-stack-engineer-roundsms-marketing-solutions-bengaluru-2-to-5-years-281226009332
+Infosys,Java Full Stack Developer,"Bengaluru, Pune, Delhi / NCR, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-pune-bengaluru-delhi-ncr-5-to-10-years-180826010448
+Infosys,Java Spring Boot Developer,"Bengaluru, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-spring-boot-developer-infosys-pune-chennai-bengaluru-1-to-2-years-180826042980
+Infosys,Java Full Stack Developer,"Bengaluru, Hyderabad, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-200826034143
+Infosys,Java Full Stack Developer,"Bengaluru, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-pune-chennai-bengaluru-5-to-10-years-120826042273
+Infosys,Java Spring Boot Developer,"Bengaluru, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-spring-boot-developer-infosys-pune-chennai-bengaluru-2-to-5-years-100826014171
+Infosys,Java Full Stack Developer,"Bengaluru, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-pune-chennai-bengaluru-5-to-10-years-170826023142
+Infosys,Java Full Stack Developer,"Bengaluru, Kolkata, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-kolkata-chennai-bengaluru-5-to-10-years-200826034458
+Infosys,Java Full Stack Developer,"Bengaluru, Pune, Delhi / NCR, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-pune-bengaluru-delhi-ncr-5-to-10-years-200826034267
+Infosys,Java Full Stack Developer (Angular),"Bengaluru, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-angular-infosys-pune-chennai-bengaluru-3-to-5-years-280526030601
+Infosys,Java Full Stack Developer,"Bengaluru, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-pune-chennai-bengaluru-5-to-10-years-170826002584
+Infosys,Java Full Stack Developer(Angular),"Bengaluru, Hyderabad, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-angular-infosys-hyderabad-chennai-bengaluru-2-to-5-years-020726025169
+Infosys,JAVA+Angular Developer - (2-15) YRS,"Bengaluru, Hyderabad, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-angular-developer-2-15-yrs-infosys-hyderabad-chennai-bengaluru-2-to-7-years-291026037539
+Infosys,Java Full Stack Developer,"Bengaluru, Hyderabad, Pune, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-pune-bengaluru-8-to-10-years-261225027018
+Scout Incorporation,Java Back End Developer,"Noida, Gurugram, Delhi / NCR, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-back-end-developer-scout-incorporation-noida-gurugram-delhi-ncr-1-to-5-years-281226008741
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439491-S1980413_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5438984-S1980055_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5990166-S2081075_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439369-S1980465_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5779882-S2069980_en&title=Custom+Software+Engineer&SRC=RECNau
+Ss&c Technologies,Java Developer Trainee,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-trainee-ss-c-technologies-hyderabad-0-to-1-years-281226009374
+Infosys,Java Developer + Angular - Hyderabad,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-angular-hyderabad-infosys-hyderabad-5-to-10-years-280526028370
+Infosys,Java Developer + Angular - Hyderabad - BV,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-angular-hyderabad-bv-infosys-hyderabad-5-to-10-years-060726020785
+Infosys,AWS Production Support Software Engineer - INF (8-10yrs),"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-aws-production-support-software-engineer-inf-8-10yrs-infosys-hyderabad-8-to-10-years-041126021754
+Infosys,AWS Production Support Software Engineer - INF 8-15 yrs,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-aws-production-support-software-engineer-inf-8-15-yrs-infosys-hyderabad-8-to-13-years-041126010884
+Infosys,Java Developer react or angular,"Hyderabad, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-react-or-angular-infosys-hyderabad-pune-chennai-2-to-3-years-100826001352
+Agilite Group Technologies,Software Engineer,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-software-engineer-agilite-group-technologies-hyderabad-3-to-6-years-281226006995
+The Glove,Golang Developer | Software Engineer,"Hyderabad, Pune, Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-golang-developer-software-engineer-the-glove-hyderabad-pune-chennai-3-to-6-years-281226006362
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5992695-S2081017_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Hyderabad, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5992692-S2081024_en&title=Custom+Software+Engineer&SRC=RECNau
+Infosys,Java Full Stack Developer,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-5-to-9-years-010626005988
+Infosys,Java Full Stack Developer - Pune,"Hyderabad, Pune, Mumbai (All Areas), India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-pune-infosys-hyderabad-pune-mumbai-all-areas-5-to-8-years-051225037950
+Infosys,Java Full Stack Developer - Pune,"Hyderabad, Pune, Mumbai (All Areas), India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-pune-infosys-hyderabad-pune-mumbai-all-areas-2-to-7-years-200826026386
+Infosys,Java Full Stack Developer,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-5-to-9-years-270426028951
+Infosys,Java Full Stack Developer,"Hyderabad, Chennai, Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-chennai-bengaluru-4-to-9-years-080826015550
+Infosys,Java Full Stack Developer,"Hyderabad, Chennai, Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-infosys-hyderabad-chennai-bengaluru-3-to-7-years-310526004062
+Infosys,Java Fullstack+Angular & Cloud @ Infosys,"Hyderabad, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-fullstack-angular-cloud-infosys-infosys-hyderabad-6-to-10-years-071226033924
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5813886-S2072637_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5785915-S2072372_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5745577-S2069299_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5748435-S2072744_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5920263-S2076800_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5819016-S2076351_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5819017-S2076350_en&title=Custom+Software+Engineer&SRC=RECNau
+NR Consulting,Fullstack Developer-Java,"Pune, India",2026-12-28,naukri,https://www.naukri.com/job-listings-fullstack-developer-java-nr-consulting-pune-5-to-10-years-281226008416
+Onzestt Services,Java Microservice Developer,"Pune, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-microservice-developer-onzestt-services-pune-4-to-7-years-281226007930
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5328083-S1944539_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Pune, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5776836-S2069928_en&title=Custom+Software+Engineer&SRC=RECNau
+Infosys,Java Full Stack Developer (Angular),"Pune, Chennai, Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-full-stack-developer-angular-infosys-pune-chennai-bengaluru-3-to-5-years-280526030842
+Infosys,.Net Fullstack Developer (Angular),"Pune, Chennai, Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-net-fullstack-developer-angular-infosys-pune-chennai-bengaluru-3-to-5-years-210826038239
+Clover Infotech,Java Developer,"Mumbai, Navi Mumbai, Mumbai (All Areas), India",2026-12-28,naukri,https://www.naukri.com/job-listings-java-developer-clover-infotech-mumbai-navi-mumbai-mumbai-all-areas-5-to-10-years-281226005220
+Pachaiyammal,JAVA Developer Fresher,"Chennai, India",2026-12-27,naukri,https://www.naukri.com/job-listings-java-developer-fresher-pachaiyammal-chennai-0-to-1-years-271226004040
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5438899-S1980219_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,AI Native Software Engineer,"Chennai, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5436483-S1978374_en&title=AI+Native+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Bengaluru, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5438919-S1980534_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Chennai, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5771088-S2069839_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Chennai, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439642-S1980473_en&title=Custom+Software+Engineer&SRC=RECNau
+Accenture,Custom Software Engineer,"Kolkata, India",2026-12-28,naukri-direct,https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5969314-S2081294_en&title=Custom+Software+Engineer&SRC=RECNau
+Scout Incorporation,Software Engineer,"Noida, Gurugram, Delhi / NCR, India",2026-12-28,naukri,https://www.naukri.com/job-listings-software-engineer-scout-incorporation-noida-gurugram-delhi-ncr-1-to-5-years-281226010192
+Lab.Computer,Backend Developer,"Remote, India",2026-12-28,indeed,https://in.indeed.com/viewjob?jk=fec00d0aabf2d4cd
+InspectJs,AI Full-stack developer (Python - React),"Remote, India",2026-12-26,indeed,https://in.indeed.com/viewjob?jk=8b6cc33f086b43ea
+Symphoni Hr,Python Fullstack Developer,"Bengaluru, India",2026-12-28,naukri,https://www.naukri.com/job-listings-python-fullstack-developer-symphoni-hr-bengaluru-5-to-8-years-281226010141
+Blackstraw Technologies,Walk-in || Python Full Stack Developer (Angular)- Blackstraw- Chennai- Immediate,"Chennai, India",2026-12-28,naukri,https://www.naukri.com/job-listings-python-full-stack-developer-angular-blackstraw-chennai-immediate-blackstraw-technologies-chennai-5-to-10-years-201126011774
+BONC,Frontend Engineering / UI UX - Next.js (Web & Platform Interfaces),"Remote, India",2026-12-27,indeed,https://in.indeed.com/viewjob?jk=a6d0b7e7e358083e
+Intrics Solutions,Software Engineer,"Noida, India",2026-12-27,naukri,https://www.naukri.com/job-listings-software-engineer-intrics-solutions-noida-3-to-5-years-271226003879
