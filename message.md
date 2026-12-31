@@ -1,157 +1,124 @@
-# 126 new jobs - 30 Dec 2026
+# 93 new jobs - 31 Dec 2026
 
-## Bengaluru (52)
+## Bengaluru (42)
 
-- **Cisco** - [Software Engineer â€“ AI Developer Tools - 7+ yrs](https://careers.cisco.com/global/en/job/2033221) - KA, India - 2026-12-29 - via Career site
-- **Accenture** - [AI Native Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439548-S1980119_en&title=AI+Native+Software+Engineer&SRC=RECNau) (x7 openings) - Bengaluru, India - 2026-12-29 - via Career site
-- **Accenture** - [Custom Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439658-S1980291_en&title=Custom+Software+Engineer&SRC=RECNau) (x11 openings) - Bengaluru, India - 2026-12-29 - via Career site
-- **ADP Softech** - [SFCC Backend Developer Consultant](https://in.indeed.com/viewjob?jk=5b3ea015e27f0fd7) - KA, India - 2026-12-30 - via Indeed
-- **Akhilaa Steels Pvt Ltd** - [Associate Software Engineer](https://in.indeed.com/viewjob?jk=22aaeb49722ba30d) - KA, India - 2026-12-30 - via Indeed
-- **Ceres Environmental Services** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-ceres-environmental-services-bengaluru-6-to-7-years-021226014990) - Bengaluru, India - 2026-12-30 - via Naukri
-- **Clover Infotech** - [Java Developer](https://www.cloverinfotech.com/jobs/java-developer/) - Bengaluru, Mumbai, Hyderabad, New Delhi, Pune, Chennai, India - 2026-12-29 - via Career site
-- **Darahaas Global Services** - [Forward Deployed Software Engineer](https://www.naukri.com/job-listings-forward-deployed-software-engineer-darahaas-global-services-hyderabad-pune-bengaluru-5-to-10-years-301226008039) - Pune, Hyderabad, Bengaluru, India - 2026-12-30 - via Naukri
-- **e-Solve Group** - [Junior Backend Engineer](https://www.linkedin.com/jobs/view/4504795233) - Bengaluru, Karnataka, India - 2026-12-29 - via LinkedIn
-- **EngRadar** - [Software Engineer I](https://www.linkedin.com/jobs/view/4507352073) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn
-- **Eurofins** - [.Net Fullstack Engineer](https://jobs.smartrecruiters.com/Eurofins/744000169270839) - Bengaluru, in - 2026-12-29 - via Smartrecruiters
-- **Eurofins** - [Dot Net Fullstack Developer (Angular)](https://jobs.smartrecruiters.com/Eurofins/744000169270939) - Bengaluru, in - 2026-12-29 - via Smartrecruiters
-- **gusri solutions** - [Frontend Engineer](https://in.indeed.com/viewjob?jk=60f17cda98ec25ce) - KA, India - 2026-12-28 - via Indeed
-- **Infosys** - [.Net Full Stack Developer](https://www.linkedin.com/jobs/view/4506217880) - Bengaluru, Karnataka, India - 2026-12-29 - via LinkedIn
-- **Infosys** - [.NET Fullstack](https://www.naukri.com/job-listings-net-fullstack-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226012365) (x2 openings) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Infosys** - [.Net Fullstack Developer (1-2 Years)-Pan India](https://www.naukri.com/job-listings-net-fullstack-developer-1-2-years-pan-india-infosys-hyderabad-pune-bengaluru-1-to-2-years-291226025290) - Pune, Hyderabad, Bengaluru, India - 2026-12-29 - via Naukri
-- **Infosys** - [Dot Net Fullstack Developer](https://www.naukri.com/job-listings-dot-net-fullstack-developer-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226024677) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Infosys** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023202) (x2 openings) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Infosys** - [Java Developer](https://www.naukri.com/job-listings-java-developer-infosys-hyderabad-chennai-bengaluru-5-to-10-years-291226022514) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Infosys** - [Java Developer + Azure](https://www.naukri.com/job-listings-java-developer-azure-infosys-hyderabad-chennai-bengaluru-5-to-9-years-291226023197) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Infosys** - [Java Developer -N](https://www.naukri.com/job-listings-java-developer-n-infosys-hyderabad-chennai-bengaluru-9-to-14-years-291226016051) (x2 openings) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Infosys** - [Java Full Stack Developer](https://www.linkedin.com/jobs/view/4506234191) (x2 openings) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn, Naukri
-- **Infosys** - [Java Fullstack](https://www.naukri.com/job-listings-java-fullstack-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226012283) (x2 openings) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Infosys** - [Python Full Stack Developer](https://www.linkedin.com/jobs/view/4506219793) - Bengaluru, Karnataka, India - 2026-12-29 - via LinkedIn
-- **Infosys** - [Python Fullstack Developer](https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226012441) (x3 openings) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Innova ESI** - [Python Developer (Only Immediate)](https://www.linkedin.com/jobs/view/4507357123) - Bangalore Urban, Karnataka, India - 2026-12-30 - via LinkedIn
-- **Jobility** - [Java Developer (Capital Market)](https://www.naukri.com/job-listings-java-developer-capital-market-jobility-noida-bengaluru-5-to-8-years-291226025653) - Bengaluru, Noida, India - 2026-12-29 - via Naukri
-- **Kodetocareer** - [SDE 2 – Mobile Frontend Engineer](https://in.indeed.com/viewjob?jk=bf77918a2be9aa49) - KA, India - 2026-12-29 - via Indeed
-- **LSEG** - [Software Engineer](https://www.linkedin.com/jobs/view/4506215434) - Bengaluru, Karnataka, India - 2026-12-29 - via LinkedIn
-- **LSEG (London Stock Exchange Group)** - [Software Engineer](https://lseg.wd3.myworkdayjobs.com/en-US/Careers/job/IND-Bangalore-A-RMZ-Infinity/Software-Engineer_R0126100) - KA, India - 2026-12-29 - via Career site
-- **LTM** - [Java with Kotlin Developer - LTM - Immediate joiners](https://www.naukri.com/job-listings-java-with-kotlin-developer-ltm-immediate-joiners-ltm-pune-chennai-bengaluru-8-to-13-years-301226012519) - Bengaluru, Pune, Chennai, India - 2026-12-30 - via Naukri
-- **Luminite Services** - [Java Developer](https://www.naukri.com/job-listings-java-developer-luminite-services-chennai-bengaluru-6-to-11-years-291226026132) - Bengaluru, Chennai, India - 2026-12-29 - via Naukri
-- **Maxinor - The Venture Studio** - [Software Engineer](https://www.linkedin.com/jobs/view/4505349422) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn
-- **NatWest Group** - [Python Data Engineer](https://jobs.natwestgroup.com/jobs/18608606-python-data-engineer) - KA, India - 2026-12-29 - via Career site
-- **Onzestt Services** - [Full Stack Developer (React.js & Node.js)](https://www.naukri.com/job-listings-full-stack-developer-react-js-node-js-onzestt-services-bengaluru-6-to-11-years-301226012091) - Bengaluru, India - 2026-12-30 - via Naukri
-- **Onzestt Services** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-onzestt-services-bengaluru-6-to-10-years-301226011777) - Bengaluru, India - 2026-12-30 - via Naukri
-- **Oppulenecess** - [Java Developer](https://in.indeed.com/viewjob?jk=56db74fd7a03dbff) - KA, India - 2026-12-28 - via Indeed
-- **Paribus AI** - [Python Backend Engineer](https://www.linkedin.com/jobs/view/4506283569) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn
-- **Quazynix Tech Pvt Ltd** - [SDE 2](https://in.indeed.com/viewjob?jk=1c64615000e9c12e) - KA, India - 2026-12-30 - via Indeed
-- **Radome Technologies and services pvt ltd** - [Python Full Stack Developer](https://in.indeed.com/viewjob?jk=3aaae281ea7eab1b) - KA, India - 2026-12-28 - via Indeed
-- **Sketch Brahma Technologies** - [Java Developer](https://sketchbrahma.com/careers) - KA, India - 2026-12-29 - via Career site
-- **Sketch Brahma Technologies** - [Node Js Developer](https://sketchbrahma.com/careers) - KA, India - 2026-12-29 - via Career site
-- **Sketch Brahma Technologies** - [React Js Developer](https://sketchbrahma.com/careers) - KA, India - 2026-12-29 - via Career site
-- **Synthio Labs** - [Frontend Developer](https://jobs.gem.com/synthio-labs/am9icG9zdDqVVfIOEM3wq3JHKg2197Ft) - Bengaluru, India - 2026-12-29 - via Career site
-- **Tech Mahindra** - [Software Engineer](https://www.linkedin.com/jobs/view/4505057893) - Bengaluru, Karnataka, India - 2026-12-29 - via LinkedIn
-- **The Glove** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-the-glove-bengaluru-6-to-11-years-301226013206) - Bengaluru, India - 2026-12-30 - via Naukri
-- **The Glove** - [Java Full Stack Developer (Angular)](https://www.naukri.com/job-listings-java-full-stack-developer-angular-the-glove-bangalore-rural-bengaluru-7-to-10-years-301226013125) - Bengaluru, Bangalore Rural, India - 2026-12-30 - via Naukri
-- **Thought Frameworks** - [Full Stack Developer](https://in.indeed.com/viewjob?jk=2820c0b188204251) - KA, India - 2026-12-28 - via Indeed
-- **Tradejini Financial Services** - [Front End Developer](https://www.naukri.com/job-listings-front-end-developer-tradejini-financial-services-bengaluru-0-to-4-years-291226017293) - Bengaluru(4th Block Jayanagar), India - 2026-12-29 - via Naukri
-- **Virtusa** - [Java Full Stack Developer](https://www.naukri.com/job-listings-java-full-stack-developer-virtusa-hyderabad-chennai-bengaluru-6-to-11-years-301226011773) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
-- **Winso Business Services Private Limited** - [Software developer fresher](https://in.indeed.com/viewjob?jk=6f60a860c0e7cb7d) - KA, India - 2026-12-30 - via Indeed
-- **Wipro** - [Java Developer](https://www.naukri.com/job-listings-java-developer-wipro-bengaluru-5-to-8-years-291226019194) - Bengaluru, India - 2026-12-29 - via Naukri
+- **Cargill** - [Software Engineer](https://careers.cargill.com/en/job/-/-/23251/105213303840) - KA, India - 2026-12-30 - via Career site
+- **Cisco** - [Software Engineer â€“ AI/ML](https://careers.cisco.com/global/en/job/2033880) (x2 openings) - KA, India - 2026-12-31 - via Career site
+- **Societe Generale Global Solution Centre** - [Consultant Software Engineer](https://fa-erng-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1326) - Bengaluru, India - 2026-12-30 - via Career site
+- **Societe Generale Global Solution Centre** - [Software Engineer](https://fa-erng-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1431) - Bengaluru, India - 2026-12-30 - via Career site
+- **Accenture** - [Custom Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439612-S1980077_en&title=Custom+Software+Engineer&SRC=RECNau) (x6 openings) - Bengaluru, India - 2026-12-30 - via Career site
+- **Artech** - [Python Developer with GenAI](https://www.linkedin.com/jobs/view/4506513649) - Bangalore Urban, Karnataka, India - 2026-12-30 - via LinkedIn
+- **Cirruslabs** - [AI Fullstack Engineer (FDE)](https://www.naukri.com/job-listings-ai-fullstack-engineer-fde-cirruslabs-hyderabad-bengaluru-mumbai-all-areas-5-to-10-years-311226010836) - Bengaluru, Hyderabad, Mumbai (All Areas), India - 2026-12-31 - via Naukri
+- **Cito Techno** - [Full Stack AI Engineer](https://in.indeed.com/viewjob?jk=bd023c29b5f50a9b) - KA, India - 2026-12-30 - via Indeed
+- **Deskzero** - [SAP BTP Java Developer](https://www.naukri.com/job-listings-sap-btp-java-developer-deskzero-bengaluru-4-to-7-years-301226027090) - Bengaluru, India - 2026-12-30 - via Naukri
+- **Embitel Technologies** - [Embedded Software Engineer](https://www.naukri.com/job-listings-embedded-software-engineer-embitel-technologies-bengaluru-0-to-3-years-311226011757) - Bengaluru, India - 2026-12-31 - via Naukri
+- **Experis** - [Java Full Stack Developer](https://www.naukri.com/job-listings-java-full-stack-developer-experis-hyderabad-pune-bengaluru-5-to-10-years-301226025783) - Pune, Hyderabad, Bengaluru, India - 2026-12-30 - via Naukri
+- **Fallyn Technologies** - [Java Developer - Fresher - Urgent Opening](https://www.naukri.com/job-listings-java-developer-fresher-urgent-opening-fallyn-technologies-hyderabad-chennai-bengaluru-0-to-1-years-040426012339) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
+- **Genpact** - [.Net Full stack Developer with Redux](https://www.naukri.com/job-listings-net-full-stack-developer-with-redux-genpact-hyderabad-pune-bengaluru-10-to-13-years-311226012273) - Bengaluru, Hyderabad, Pune, India - 2026-12-31 - via Naukri
+- **HYrEzy Tech Solutions** - [Frontend Engineer - React and TypeScript](https://www.linkedin.com/jobs/view/4506527733) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn
+- **Icy Vintage** - [Full Stack Developer at Icy.com in Bengaluru, India](https://in.indeed.com/viewjob?jk=f6e880587204d33e) - KA, India - 2026-12-31 - via Indeed
+- **Inflection** - [SDE2-Backend](https://jobs.ashbyhq.com/inflectionio/8fdb37d1-b172-4d8f-89d9-794e5e9949e1?utm_source=L9nkmmP6Bz) - KA, India - 2026-12-30 - via Career site
+- **Infosys** - [Dot Net Full stack - PAN INDIA (0-2 Years)](https://www.naukri.com/job-listings-dot-net-full-stack-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226008439) - Bengaluru, Hyderabad, Chennai, India - 2026-12-31 - via Naukri
+- **Infosys** - [Dot Net Fullstack Developer](https://www.naukri.com/job-listings-dot-net-fullstack-developer-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226024641) - Bengaluru, Hyderabad, Chennai, India - 2026-12-31 - via Naukri
+- **Infosys** - [Java Developer](https://www.naukri.com/job-listings-java-developer-infosys-hyderabad-chennai-bengaluru-5-to-9-years-281226019714) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
+- **Infosys** - [Java Full Stack - PAN INDIA (0-2 Years)](https://www.naukri.com/job-listings-java-full-stack-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226008402) - Bengaluru, Hyderabad, Chennai, India - 2026-12-31 - via Naukri
+- **Infosys** - [Java Full Stack Developer + Reactjs](https://www.naukri.com/job-listings-java-full-stack-developer-reactjs-infosys-hyderabad-pune-bengaluru-5-to-9-years-301226021908) - Pune, Hyderabad, Bengaluru, India - 2026-12-31 - via Naukri
+- **Infosys** - [Python Full Stack - PAN INDIA (0-2 Years)](https://www.naukri.com/job-listings-python-full-stack-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-301226008501) - Bengaluru, Hyderabad, Chennai, India - 2026-12-31 - via Naukri
+- **Infosys** - [Python Full Stack Developer(PAN INDIA)](https://www.naukri.com/job-listings-python-full-stack-developer-pan-india-infosys-pune-chennai-bengaluru-0-to-2-years-301226027650) - Pune, Chennai, Bengaluru, India - 2026-12-30 - via Naukri
+- **Infosys** - [Python Fullstack Developer- PAN INDIA (0-2 Years)](https://www.naukri.com/job-listings-python-fullstack-developer-pan-india-0-2-years-infosys-hyderabad-chennai-bengaluru-0-to-2-years-291226023900) (x3 openings) - Bengaluru, Hyderabad, Chennai, India - 2026-12-31 - via Naukri
+- **JENOPTIK** - [Frontend Developer](https://www.linkedin.com/jobs/view/4505349587) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn
+- **LTM** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-ltm-pune-chennai-bengaluru-6-to-9-years-311226008495) - Bengaluru, Pune, Chennai, India - 2026-12-31 - via Naukri
+- **MetaDesign Solutions (MDS)** - [Java Backend Developer](https://metadesignsolutions.com/career#openings) - Bengaluru, India - 2026-12-30 - via Career site
+- **Molex** - [Frontend Developer](https://ars2.equest.com/?response_id=a61ea127bc96da9428c350e80d6ee21a) - KA, India - 2026-12-31 - via Career site, LinkedIn
+- **Moxieit Digital** - [Front End Developer](https://www.naukri.com/job-listings-front-end-developer-moxieit-digital-bengaluru-4-to-6-years-301226926124) (x2 openings) - Bengaluru, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-bengaluru-2-to-5-years-301226926109) - Bengaluru, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Frontend engineer](https://www.naukri.com/job-listings-frontend-engineer-moxieit-digital-bengaluru-2-to-5-years-301226922334) - Bengaluru, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Backbase developer](https://www.naukri.com/job-listings-java-backbase-developer-moxieit-digital-hyderabad-chennai-bengaluru-5-to-10-years-301226926145) - Bengaluru, Hyderabad, Chennai, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates](https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-bengaluru-4-to-9-years-301226922697) - Bengaluru, India - 2026-12-30 - via Naukri
+- **Orange Mantra** - [Embedded Software Engineer](https://www.orangemantra.com/career/job-details.php?Job-00745) - KA, India - 2026-12-29 - via Career site
+- **PayPal** - [Software Engineer](https://paypal.eightfold.ai/careers/job/274924240530) - KA, India - 2026-12-30 - via Career site, LinkedIn
+- **Radcube** - [Front-End Developer](https://jobs.radcube.com/jobs/Careers/208841000008096125) - Bengaluru, India - 2026-12-30 - via Career site
+- **Recruise India Consulting** - [Backend - Java Developer](https://www.naukri.com/job-listings-backend-java-developer-recruise-india-consulting-bengaluru-2-to-5-years-301226014018) - Bengaluru, India - 2026-12-30 - via Naukri
+- **Seacross Recruitment Services** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-seacross-recruitment-services-noida-bengaluru-5-to-10-years-311226009945) - Bengaluru, Noida, India - 2026-12-31 - via Naukri
+- **Sketch Brahma Technologies** - [React Native Developer](https://sketchbrahma.com/careers) - KA, India - 2026-12-29 - via Career site
+- **Sov Technologies** - [Java Backend Developer](https://arnnimasolution.com/careers) - Bengaluru, Pune, Chennai, Coimbatore, India - 2026-12-30 - via Career site
+- **Talentmatics** - [Python Developer](https://www.linkedin.com/jobs/view/4506508677) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn
+- **TalentRabbit** - [Frontend Developer](https://www.linkedin.com/jobs/view/4505349438) - Bengaluru, Karnataka, India - 2026-12-30 - via LinkedIn
 
-## Hyderabad (14)
+## Hyderabad (8)
 
-- **Accenture** - [AI Native Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5439577-S1980433_en&title=AI+Native+Software+Engineer&SRC=RECNau) - Hyderabad, India - 2026-12-29 - via Career site
-- **Accenture** - [Custom Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5440248-S1980202_en&title=Custom+Software+Engineer&SRC=RECNau) (x3 openings) - Hyderabad, India - 2026-12-29 - via Career site
-- **Allegis Group** - [Python Software Developer](https://www.naukri.com/job-listings-python-software-developer-allegis-group-hyderabad-pune-7-to-10-years-301226012572) - Hyderabad, Pune, India - 2026-12-30 - via Naukri
-- **Blyft** - [Full Stack Developer – Product Engineering](https://in.indeed.com/viewjob?jk=0038c11286caf571) - TS, India - 2026-12-29 - via Indeed
-- **CGI** - [Java Developer](https://www.naukri.com/job-listings-java-developer-cgi-hyderabad-7-to-12-years-291226017276) - Hyderabad, India - 2026-12-29 - via Naukri
-- **Coforge** - [Java Developer (with PLSQL)](https://www.naukri.com/job-listings-java-developer-with-plsql-coforge-hyderabad-greater-noida-delhi-ncr-2-to-5-years-291226025395) (x2 openings) - Hyderabad, Greater Noida, Delhi / NCR, India - 2026-12-29 - via Naukri
-- **EPAM Systems** - [Python Software Engineer - Algorithms & Data structures](https://careers.epam.com/en/vacancy/bltdiyb01grgv09189w_en?city=Hyderabad&state=Telangana&country=India&utm_source=indeed&utm_medium=xml-job-feed&utm_campaign=ta) - TS, India - 2026-12-29 - via Career site, Naukri
-- **Infor** - [Software Engineer](https://careers.infor.com/postings/7b6262c4-c3c5-4d84-9a56-ab401d31df5e?utm_medium=job_board&utm_source=indeed) - TS, India - 2026-12-29 - via Career site
-- **Infosys** - [AWS Production Support Software Engineer - INF (10-15yrs)](https://www.naukri.com/job-listings-aws-production-support-software-engineer-inf-10-15yrs-infosys-hyderabad-10-to-15-years-041126021819) - Hyderabad, India - 2026-12-30 - via Naukri
-- **Infosys** - [Java Full Stack Developer -hyd](https://www.naukri.com/job-listings-java-full-stack-developer-hyd-infosys-hyderabad-5-to-8-years-281226012443) - Hyderabad, India - 2026-12-30 - via Naukri
-- **Infosys** - [Python Fullstack Developer](https://www.naukri.com/job-listings-python-fullstack-developer-infosys-hyderabad-pune-ahmedabad-0-to-2-years-291226024140) - Pune, Hyderabad, Ahmedabad, India - 2026-12-30 - via Naukri
-- **Ohara It Solutions** - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-ohara-it-solutions-hyderabad-5-to-6-years-301226009123) - Hyderabad, India - 2026-12-30 - via Naukri
-- **Optum** - [Software Engineer](https://uhg.taleo.net/careersection/10780/jobdetail.ftl?job=2402823&lang=en) - TS, India - 2026-12-30 - via Career site
-- **Walking Tree** - [Java Developer](https://www.naukri.com/job-listings-java-developer-walking-tree-hyderabad-7-to-12-years-301226011928) - Hyderabad, India - 2026-12-30 - via Naukri
+- **AbhiBus** - [Software Engineer - I / II(Java)](https://jobs.smartrecruiters.com/AbhiBus/744000169378129) - Hyderabad, in - 2026-12-30 - via Smartrecruiters
+- **Accenture** - [Custom Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5899063-S2081486_en&title=Custom+Software+Engineer&SRC=RECNau) (x2 openings) - Hyderabad, India - 2026-12-30 - via Career site
+- **Allegis Group** - [Java Developer](https://www.naukri.com/job-listings-java-developer-allegis-group-hyderabad-pune-8-to-13-years-301226018943) - Hyderabad, Pune, India - 2026-12-30 - via Naukri
+- **Clann Staffing** - [Palantir Foundry Fullstack Engineer](https://clannstaffing.hiresome.ai/apply_form/palantir-foundry-fullstack-engineer-6b349c7dc724ed49aa139172) - TS, India - 2026-12-30 - via Career site
+- **Infosys** - [.Net Fullstack Developer (0-2 Years)-Pan India](https://www.naukri.com/job-listings-net-fullstack-developer-0-2-years-pan-india-infosys-bhubaneswar-hyderabad-mysuru-0-to-2-years-301226027844) - Hyderabad, Bhubaneswar, Mysuru, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-hyderabad-2-to-5-years-301226925824) - Hyderabad, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Backbase Developer](https://www.naukri.com/job-listings-java-backbase-developer-moxieit-digital-hyderabad-5-to-10-years-301226926134) (x2 openings) - Hyderabad, India - 2026-12-30 - via Naukri
+- **Sunrise Biztech Systems** - [Software Engineer  AI/ML Inference & Validation](https://www.naukri.com/job-listings-software-engineer-ai-ml-inference-validation-sunrise-biztech-systems-hyderabad-2-to-4-years-311226011429) - Hyderabad, India - 2026-12-31 - via Naukri
 
-## Pune (8)
+## Pune (12)
 
-- **Allegis Group** - [Java Developer](https://www.naukri.com/job-listings-java-developer-allegis-group-pune-7-to-12-years-291226019100) - Pune, India - 2026-12-29 - via Naukri
-- **Educe Solutions** - [Python AI/ML Developer](https://www.naukri.com/job-listings-python-ai-ml-developer-educe-solutions-pune-3-to-4-years-301226012721) - Pune(Kothrud), India - 2026-12-30 - via Naukri
-- **Fiserv** - [Java Product Developer](https://www.naukri.com/job-listings-java-product-developer-fiserv-pune-5-to-8-years-291226017893) - Pune, India - 2026-12-29 - via Naukri
-- **Grazign** - [Java Developer](https://www.analectstechnologies.com/job-opening-for-java-web-developer) - Pune, India - 2026-12-29 - via Career site
-- **Infosys** - [Fullstack Web Developer(React+Node+Typescript)_2026](https://www.naukri.com/job-listings-fullstack-web-developer-react-node-typescript-2026-infosys-thane-pune-mumbai-all-areas-5-to-9-years-111126034310) (x4 openings) - Pune, Thane, Mumbai (All Areas), India - 2026-12-30 - via Naukri
-- **Infosys** - [Fullstack Web Developer(React+Node+Typescript)_Infosys](https://www.naukri.com/job-listings-fullstack-web-developer-react-node-typescript-infosys-infosys-thane-pune-mumbai-all-areas-5-to-9-years-111126034313) - Pune, Thane, Mumbai (All Areas), India - 2026-12-30 - via Naukri
-- **Infosys** - [Java Full Stack Developer- PAN INDIA (0-2 Years Exp)](https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-kolkata-pune-ahmedabad-0-to-2-years-291226025040) - Pune, Kolkata, Ahmedabad, India - 2026-12-30 - via Naukri
-- **Tsys Global Solutions** - [Software Engineer (Java Backend Developer)](https://tsys.wd1.myworkdayjobs.com/en-US/TSYS/job/PUNE--INDIA/Software-Engineer--3-6-Years--Java-Backend-Developer-_R0079296) - Pune, India - 2026-12-29 - via Career site
+- **Accenture** - [Custom Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5765434-S2069587_en&title=Custom+Software+Engineer&SRC=RECNau) (x2 openings) - Pune, India - 2026-12-30 - via Career site
+- **Agiliad** - [Java Developer](https://www.naukri.com/job-listings-java-developer-agiliad-pune-4-to-7-years-311226011978) - Pune(Pune Station), India - 2026-12-31 - via Naukri
+- **Hinduja Tech** - [Full stack, AI enabled application, React.js, JavaScript, Microservice](https://www.naukri.com/job-listings-full-stack-ai-enabled-application-react-js-javascript-microservice-hinduja-tech-pune-9-to-16-years-311226010871) - Pune, India - 2026-12-31 - via Naukri
+- **Infosys** - [.Net Fullstack](https://www.naukri.com/job-listings-net-fullstack-infosys-pune-delhi-ncr-mumbai-all-areas-0-to-2-years-311226008446) (x2 openings) - Pune, Delhi / NCR, Mumbai (All Areas), India - 2026-12-31 - via Naukri
+- **Infosys** - [Java Full Stack Developer- PAN INDIA (0-2 Years Exp)](https://www.naukri.com/job-listings-java-full-stack-developer-pan-india-0-2-years-exp-infosys-kolkata-pune-ahmedabad-0-to-2-years-291226024124) - Pune, Kolkata, Ahmedabad, India - 2026-12-31 - via Naukri
+- **Infosys** - [Java fullstack](https://www.naukri.com/job-listings-java-fullstack-infosys-pune-delhi-ncr-mumbai-all-areas-0-to-2-years-311226008403) (x2 openings) - Pune, Delhi / NCR, Mumbai (All Areas), India - 2026-12-31 - via Naukri
+- **Kshetrapati Industries** - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-kshetrapati-industries-navi-mumbai-pune-mumbai-all-areas-0-to-0-years-301226028435) - Pune, Navi Mumbai, Mumbai (All Areas), India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-pune-2-to-5-years-301226925946) - Pune, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates](https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-pune-4-to-9-years-301226922509) - Pune, India - 2026-12-30 - via Naukri
+- **Qualys** - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-qualys-pune-2-to-4-years-311226010165) - Pune(Balewadi), India - 2026-12-31 - via Naukri
+- **Quest Global** - [Java Backend Developer (with Agentic AI)-Quest Global-Pune](https://www.naukri.com/job-listings-java-backend-developer-with-agentic-ai-quest-global-pune-quest-global-pune-7-to-12-years-311226011428) - Pune, India - 2026-12-31 - via Naukri
+- **UST** - [Dot Net with React Full-Stack - Developer II - Software Engineering](https://usource.ripplehire.com/candidate/?token=tW9pDapUrdIauOK07Wzb&lang=en#detail/job/67282) - Pune, India - 2026-12-30 - via Career site
 
-## Mumbai (2)
+## Mumbai (4)
 
-- **Clover Infotech** - [Front-End Developer (Flutter)](https://www.cloverinfotech.com/jobs/front-end-developer-flutter/) - Mumbai, India - 2026-12-29 - via Career site
-- **Impact Infotech** - [Java Full Stack Developer](https://www.naukri.com/job-listings-java-full-stack-developer-impact-infotech-navi-mumbai-2-to-6-years-301226012822) - Navi Mumbai, India - 2026-12-30 - via Naukri
+- **InfoBeans** - [Java Software Developer](https://www.naukri.com/job-listings-java-software-developer-infobeans-mumbai-indore-chennai-5-to-10-years-311226012529) - Mumbai, Indore, Chennai, India - 2026-12-31 - via Naukri
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-mumbai-suburban-2-to-5-years-301226924559) (x3 openings) - Mumbai Suburban, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates](https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-mumbai-suburban-4-to-9-years-301226924893) (x2 openings) - Mumbai Suburban, India - 2026-12-30 - via Naukri
+- **naaptol** - [Trainee Software Engineer](https://www.naukri.com/job-listings-trainee-software-engineer-naaptol-online-shopping-pvt-ltd-navi-mumbai-0-to-1-years-311226010756) - Navi Mumbai, India - 2026-12-31 - via Naukri
 
-## Maharashtra (11)
+## Maharashtra (5)
 
-- **Barclays** - [Software Engineer (AI)](https://search.jobs.barclays/job/pune/software-engineer-ai/13015/105211700688) - MH, India - 2026-12-29 - via Career site
-- **Equifax** - [Software Engineer II](https://careers.equifax.com/en/jobs/j00179308/software-engineer-ii/) - MH, India - 2026-12-29 - via Career site
-- **Gephels** - [Full Stack Developer - Experienced (Work from Office)](https://www.gephels.com/careers-jobs-opening-at-gephels#) - MH, India - 2026-12-29 - via Career site
-- **Knowletive Services** - [Software Developer com technology Trainer](https://in.indeed.com/viewjob?jk=a636ca5c4811188f) - MH, India - 2026-12-29 - via Indeed
-- **Medline Industries** - [Associate Developer Analyst IT - Full Stack (Java & Oracle)](https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Associate-Developer-Analyst-IT----Full-Stack--Java---Oracle-_R2625313) - MH, India - 2026-12-29 - via Career site
-- **Micro integrated semiconductor service pvt ltd** - [Backend Developer](https://in.indeed.com/viewjob?jk=214ae78add1de9dc) - MH, India - 2026-12-28 - via Indeed
-- **Shyena Tech Yarns Pvt Ltd** - [Node js developer](https://in.indeed.com/viewjob?jk=8cbc557f7b32cb53) - MH, India - 2026-12-28 - via Indeed
-- **UBS** - [Java Developer](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353114&codes=IINDD) - MH, India - 2026-12-29 - via Career site
-- **UBS** - [Java Fullstack Developer](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=356022&codes=IINDD) - MH, India - 2026-12-30 - via Career site
-- **UBS** - [Java/SQL Engineer](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=353118&codes=IINDD) - MH, India - 2026-12-29 - via Career site
-- **UBS** - [Software Engineer - Flowable / BPMN](https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012&PageType=JobDetails&jobid=346732&codes=IINDD) - MH, India - 2026-12-29 - via Career site
+- **Ai India Innovations** - [PHP / Java Developer](https://in.indeed.com/viewjob?jk=f5197f91ef1c7370) - MH, India - 2026-12-29 - via Indeed
+- **Centiro** - [Software Developer (Full Stack)](https://career.centiro.com/jobs/6289688-software-developer-full-stack) - MH, India - 2026-12-30 - via Career site
+- **Ecotech IT Solutions** - [Full Stack Developer (.Net + React)](https://ecotech.ai/careers/) - MH, India - 2026-12-30 - via Career site
+- **InfoBeans** - [Python Automation Engineer](https://in.indeed.com/viewjob?jk=6c9f821a138dad0f) - MH, India - 2026-12-30 - via Indeed
+- **NiCE** - [Specialist Software Engineer, CX](https://grnh.se/m0e61ca2teu) - MH, India - 2026-12-30 - via Career site
 
 ## Delhi NCR (3)
 
-- **Nxtwave Disruptive Technologies** - [Software Engineer](https://www.naukri.com/job-listings-software-engineer-nxtwave-disruptive-technologies-noida-0-to-1-years-291226016725) - Noida, India - 2026-12-29 - via Naukri
-- **Techbuddies IT Services Pvt Ltd** - [Software Developer](https://www.naukri.com/job-listings-software-developer-techbuddies-it-services-pvt-ltd-noida-0-to-3-years-291226018469) - Noida(Sector 64), India - 2026-12-29 - via Naukri
-- **Vlink** - [AI Full-Stack Engineer (Mobile + Backend)](https://www.naukri.com/job-listings-ai-full-stack-engineer-mobile-backend-vlink-gurugram-2-to-6-years-301226013879) - Gurugram, India - 2026-12-30 - via Naukri
+- **Ekloud Inc** - [FrontEnd Developer - PowerPages](https://ekloudservices.com/career/explore-opportunities?job_id=z5G7h3l6a1kMvyS65NP3c5A-81cjhoZ2s9NW3ZMwlQk=) - Faridabad, India - 2026-12-30 - via Career site
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-greater-noida-2-to-5-years-301226925706) (x3 openings) - Greater Noida, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates](https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-greater-noida-4-to-9-years-301226925995) - Greater Noida, India - 2026-12-30 - via Naukri
 
-## Chennai (4)
+## Chennai (5)
 
-- **Accenture** - [AI Native Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5438633-S1980322_en&title=AI+Native+Software+Engineer&SRC=RECNau) (x3 openings) - Chennai, India - 2026-12-29 - via Career site
-- **Accenture** - [Custom Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5440272-S1980316_en&title=Custom+Software+Engineer&SRC=RECNau) (x2 openings) - Chennai, India - 2026-12-29 - via Career site
-- **Virtusa** - [Full Stack Software Engineer (Java, Spring, React, Kafka)](https://www.naukri.com/job-listings-full-stack-software-engineer-java-spring-react-kafka-virtusa-chennai-8-to-13-years-301226008113) - Chennai, India - 2026-12-30 - via Naukri
-- **Vjh Software** - [Backend Developer with Java & AWS](https://www.naukri.com/job-listings-backend-developer-with-java-aws-vjh-software-chennai-9-to-11-years-291226020386) - Chennai(Guindy), India - 2026-12-29 - via Naukri
+- **Accenture** - [AI Native Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5438625-S1980197_en&title=AI+Native+Software+Engineer&SRC=RECNau) - Chennai, India - 2026-12-30 - via Career site
+- **Accenture** - [Custom Software Engineer](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5960149-S2081907_en&title=Custom+Software+Engineer&SRC=RECNau) (x2 openings) - Chennai, India - 2026-12-30 - via Career site
+- **eG Innovations** - [Software Engineer - Java](https://www.naukri.com/job-listings-software-engineer-java-eg-innovations-chennai-2-to-4-years-080525916492) - Chennai, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-chennai-2-to-5-years-301226924101) - Chennai, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates](https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-chennai-4-to-9-years-301226924457) - Chennai, India - 2026-12-30 - via Naukri
 
 ## Kolkata (1)
 
-- **Shyam Sundar Co Jewellers** - [Full-Stack Software Developer](https://www.naukri.com/job-listings-full-stack-software-developer-shyam-sundar-co-jewellers-kolkata-3-to-5-years-281026017859) - Kolkata(Gariahat), India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-kolkata-2-to-5-years-301226923707) - Kolkata, India - 2026-12-30 - via Naukri
 
-## Remote (14)
+## Remote (4)
 
-- **ASTRA** - [Backend Engineer](https://astra.finance/careers/?ashby_jid=34527903-a744-4039-a43d-0d2272866e56) - Remote, India - 2026-12-29 - via Career site
-- **Cito Techno** - [Salesforce Commerce Cloud (SFCC) Backend Developer](https://in.indeed.com/viewjob?jk=1beab49ef38376fa) - Remote, India - 2026-12-30 - via Indeed
-- **Distinct Cloud Labs** - [Full Stack AI Developer - Remote](https://in.indeed.com/viewjob?jk=57e06e31d36e525d) - Remote, India - 2026-12-30 - via Indeed
-- **ETDOX** - [Full Stack Developer](https://in.indeed.com/viewjob?jk=0e071a06f413defe) - Remote, India - 2026-12-28 - via Indeed
-- **Kansoft Solution** - [GCP AI Full-Stack Engineer](https://in.indeed.com/viewjob?jk=f3043cf747034ab6) - Remote, India - 2026-12-28 - via Indeed
-- **Lab.Computer** - [Frontend Developer (React.js / Next.js](https://in.indeed.com/viewjob?jk=5d01dea82753b5ad) - Remote, India - 2026-12-28 - via Indeed
-- **Optum** - [Software Engineer](https://careers.unitedhealthgroup.com/job/minnetonka/software-engineer/34088/105218380560) - 2409326 | Minnetonka, Minnesota | Remote - via Crawler
-- **Rezifi** - [Backend Developer Fresher](https://rezifi.com/careers/remote-backend-developer-fresher) - Remote, India - 2026-12-29 - via Career site
-- **Rezifi** - [Backend Node.js Developer](https://rezifi.com/careers/remote-backend-nodejs-developer) - Remote, India - 2026-12-29 - via Career site
-- **Rezifi** - [Frontend Developer Fresher](https://rezifi.com/careers/remote-frontend-developer-fresher) - Remote, India - 2026-12-29 - via Career site
-- **Rezifi** - [Full Stack Developer Fresher](https://rezifi.com/careers/remote-full-stack-developer-fresher) - Remote, India - 2026-12-29 - via Career site
-- **Rezifi** - [Full Stack Node.js Developer](https://rezifi.com/careers/remote-full-stack-nodejs-developer) - Remote, India - 2026-12-29 - via Career site
-- **Rezifi** - [React.js Developer](https://rezifi.com/careers/remote-reactjs-developer) - Remote, India - 2026-12-29 - via Career site
-- **United Health Group** - [Software Engineer](https://careers.unitedhealthgroup.com/job/minnetonka/software-engineer/34088/105218380560) - 2409326 | Minnetonka, Minnesota | Remote - via Crawler
+- **Cito Techno** - [SAP BTP Full-Stack Developer](https://in.indeed.com/viewjob?jk=0d94c660c49df092) - Remote, India - 2026-12-30 - via Indeed
+- **Design Tokri** - [Frontend Engineer](https://in.indeed.com/viewjob?jk=19dd7b3ed5392337) - Remote, India - 2026-12-31 - via Indeed
+- **Optum** - [Software Engineer (Full-Stack)](https://careers.unitedhealthgroup.com/job/minnetonka/software-engineer-full-stack/34088/105265143248) - 2403574 | Minnetonka, Minnesota | Remote - via Crawler
+- **United Health Group** - [Software Engineer (Full-Stack)](https://careers.unitedhealthgroup.com/job/minnetonka/software-engineer-full-stack/34088/105265143248) - 2403574 | Minnetonka, Minnesota | Remote - via Crawler
 
-## Other / unspecified (17)
+## Other / unspecified (9)
 
-- **Canonical** - [Software Engineer - Python - Container Images](https://job-boards.greenhouse.io/canonical/jobs/6222476) - India - 2026-12-29 - via Career site
-- **Cognizant** - [Full Stack Software Engineer (Node.js & AWS)](https://careers.cognizant.com/global-en/jobs/00071818501/full-stack-software-engineer-nodejs-aws/) -  - via Crawler
-- **Cognizant** - [Oracle Integration Cloud Developer - 00071705051](https://careers.cognizant.com/global-en/jobs/00071705051/oracle-integration-cloud-developer-00071705051/) -  - via Crawler
-- **Cognizant** - [Software Quality Assurance Automation Engineer](https://careers.cognizant.com/global-en/jobs/00071486321/software-quality-assurance-automation-engineer/) -  - via Crawler
-- **Everforth India Private Limited** - [Java Developer](https://www.naukri.com/job-listings-java-developer-everforth-india-private-limited-bengaluru-5-to-9-years-291226020771) - India - 2026-12-29 - via Naukri
-- **Fidelity investments** - [DeFi Quant Developer](https://jobs.fidelity.com/en/jobs/2132276/defi-quant-developer/) -  - via Crawler
-- **Flair Tech Solutions** - [.NET Full Stack Developer with Azure-Remote](https://www.naukri.com/job-listings-net-full-stack-developer-with-azure-remote-flair-tech-solutions-hyderabad-8-to-13-years-301226011573) - India - 2026-12-30 - via Naukri
-- **Intuitive** - [Full Stack Engineer](https://careers.intuitive.com/en/jobs/744000169289294/JOB219098/full-stack-engineer/) -  - via Crawler
-- **Karthika Consulting & Solutions** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-karthika-consulting-solutions-bengaluru-1-to-3-years-301226013505) - India - 2026-12-30 - via Naukri
-- **Mach 1 Global Supply Chain Services** - [Fullstack Developer](https://www.naukri.com/job-listings-fullstack-developer-mach-1-global-supply-chain-services-mysuru-5-to-10-years-301226013113) - Mysuru(Hebbal Industrial Area), India - 2026-12-30 - via Naukri
-- **Nexthink** - [We are a software company focused on helping IT to shape smart and productive workplaces.](https://nexthink.com/company/careers/jobs?careers%5Bquery%5D=software%20engineer) -  - via Crawler-Json
-- **Qualitest** - [Power Platform Developer](https://careers.quality-ai.com/job/Santa-Clara-Power-Platform-Developer-CA-95054/62724644/) -  - via Crawler
-- **QuEST Global** - [Design Engineer – AI-Driven CAD Automation](https://careers.quest-global.com/global/en/job/P-125696/Design-Engineer-AI-Driven-CAD-Automation) -  - via Crawler
-- **Tagmango** - [Frontend Developer](https://tagmango.notion.site/Frontend-Developer-7b0c49fb90bf48eda07384d99a848dc4) - India - 2026-12-29 - via Career site
-- **Taphubs** - [Frontend Developer](https://taphubs.org/career) - Thiruvananthapuram, India - 2026-12-29 - via Career site
-- **Verizon** - [HVAC Engineer](https://mycareer.verizon.com/jobs/r-1092972/hvac-engineer/) -  - via Crawler
-- **Zenq** - [Power Platform Developer](https://careers.quality-ai.com/job/Santa-Clara-Power-Platform-Developer-CA-95054/62724644/) -  - via Crawler
+- **Amazon** - [Robotics Software Engineer, Velocity](https://atoz.amazon/en-us/jobs/job/10620584) -  - via Crawler
+- **Amazon** - [Software Engineer I, Payments](https://atoz.amazon/en-us/jobs/job/10605073) -  - via Crawler
+- **AppInventiv** - [Why Should Your Business Choose Cloud Backend-as-a-Service for App Development](https://appinventiv.com/blog/cloud-backend-as-a-service-for-mobile-app-development/) -  - via Crawler
+- **Cognizant** - [AI Application Engineer](https://careers.cognizant.com/global-en/jobs/48125/ai-application-engineer/) -  - via Crawler
+- **Moxieit Digital** - [Front End Engineer](https://www.naukri.com/job-listings-front-end-engineer-moxieit-digital-vadodara-2-to-5-years-301226925579) (x11 openings) - Vadodara, India - 2026-12-30 - via Naukri
+- **Moxieit Digital** - [Java Developer(WhiteBox Testing)_FTE_Gurgaon_Immediates](https://www.naukri.com/job-listings-java-developer-whitebox-testing-fte-gurgaon-immediates-moxieit-digital-vadodara-4-to-9-years-301226925863) (x7 openings) - Vadodara, India - 2026-12-30 - via Naukri
+- **Qualitest** - [DevSecOps Engineer](https://careers.quality-ai.com/job/Noida-DevSecOps-Engineer-201309/62745944/) -  - via Crawler
+- **UST** - [Java cloud backend developer](https://usource.ripplehire.com/candidate/?token=tW9pDapUrdIauOK07Wzb&lang=en#detail/job/70152) - Thiruvananthapuram, India - 2026-12-30 - via Career site
+- **Zenq** - [DevSecOps Engineer](https://careers.quality-ai.com/job/Noida-DevSecOps-Engineer-201309/62745944/) -  - via Crawler
